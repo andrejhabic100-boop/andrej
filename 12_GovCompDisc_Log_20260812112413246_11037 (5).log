@@ -1,0 +1,5286 @@
+2026-08-12 11:24:13.471 +00:00 [DBG] Gradle dev-only lockfiles 
+2026-08-12 11:24:13.571 +00:00 [DBG] Gradle dev-only configurations 
+2026-08-12 11:24:14.045 +00:00 [INF] Run correlation id: "38bca2e8-7dcf-4b43-9a01-698f970252b0"
+2026-08-12 11:24:14.048 +00:00 [INF] Log file: /Users/runner/work/1/a/GovCompDisc_Log_20260812112413246_11037.log
+2026-08-12 11:24:14.064 +00:00 [INF] Manifest file: /Users/runner/work/1/a/GovCompDisc_Manifest_20260812112413266.json
+2026-08-12 11:24:14.064 +00:00 [INF] Metadata file: /Users/runner/work/1/a/GovCompDisc_Metadata_20260812112413266.json
+2026-08-12 11:24:14.081 +00:00 [DBG] Finished applying restrictions to detectors.
+2026-08-12 11:24:14.095 +00:00 [INF] Finding components...
+2026-08-12 11:24:14.168 +00:00 [DBG] Removing NewPipDetector from active experiments
+2026-08-12 11:24:14.175 +00:00 [DBG] Setting CocoaPods process detector timeout to 595 seconds.
+2026-08-12 11:24:14.183 +00:00 [DBG] Setting CondaLock process detector timeout to 235 seconds.
+2026-08-12 11:24:14.194 +00:00 [DBG] Logging patterns Podfile.lock for /Users/runner/work/1
+2026-08-12 11:24:14.195 +00:00 [DBG] Logging patterns conda-lock.yml:*.conda-lock.yml for /Users/runner/work/1
+2026-08-12 11:24:14.219 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.CocoaPods.PodComponentDetector
+2026-08-12 11:24:14.229 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.CondaLock.CondaLockComponentDetector
+2026-08-12 11:24:14.259 +00:00 [INF] Starting enumeration of /Users/runner/work/1
+2026-08-12 11:24:14.261 +00:00 [DBG] Setting DockerCompose process detector timeout to 235 seconds.
+2026-08-12 11:24:14.261 +00:00 [DBG] Logging patterns docker-compose.yml:docker-compose.yaml:docker-compose.*.yml:docker-compose.*.yaml:compose.yml:compose.yaml:compose.*.yml:compose.*.yaml for /Users/runner/work/1
+2026-08-12 11:24:14.262 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.DockerCompose.DockerComposeComponentDetector
+2026-08-12 11:24:14.264 +00:00 [DBG] Setting DockerReference process detector timeout to 235 seconds.
+2026-08-12 11:24:14.265 +00:00 [DBG] Logging patterns dockerfile:dockerfile.*:*.dockerfile for /Users/runner/work/1
+2026-08-12 11:24:14.265 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Dockerfile.DockerfileComponentDetector
+2026-08-12 11:24:14.265 +00:00 [DBG] Setting DotNet process detector timeout to 595 seconds.
+2026-08-12 11:24:14.266 +00:00 [DBG] Setting Go process detector timeout to 595 seconds.
+2026-08-12 11:24:14.266 +00:00 [DBG] Setting Gradle process detector timeout to 595 seconds.
+2026-08-12 11:24:14.266 +00:00 [DBG] Setting Helm process detector timeout to 235 seconds.
+2026-08-12 11:24:14.266 +00:00 [DBG] Logging patterns Chart.yaml:Chart.yml:*values*.yaml:*values*.yml for /Users/runner/work/1
+2026-08-12 11:24:14.266 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Helm.HelmComponentDetector
+2026-08-12 11:24:14.281 +00:00 [DBG] Setting Ivy process detector timeout to 235 seconds.
+2026-08-12 11:24:14.281 +00:00 [DBG] Logging patterns ivy.xml for /Users/runner/work/1
+2026-08-12 11:24:14.282 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Ivy.IvyDetector
+2026-08-12 11:24:14.320 +00:00 [DBG] Logging patterns project.assets.json for /Users/runner/work/1
+2026-08-12 11:24:14.321 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.DotNet.DotNetComponentDetector
+2026-08-12 11:24:14.321 +00:00 [DBG] Logging patterns *.lockfile for /Users/runner/work/1
+2026-08-12 11:24:14.321 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Gradle.GradleComponentDetector
+2026-08-12 11:24:14.330 +00:00 [DBG] Logging patterns go.mod:go.sum for /Users/runner/work/1
+2026-08-12 11:24:14.330 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Go.GoComponentDetector
+2026-08-12 11:24:14.841 +00:00 [DBG] Setting Linux process detector timeout to 595 seconds.
+2026-08-12 11:24:14.841 +00:00 [DBG] Setting LinuxApplicationLayer process detector timeout to 235 seconds.
+2026-08-12 11:24:14.848 +00:00 [INF] No instructions received to scan container images.
+2026-08-12 11:24:14.853 +00:00 [INF] No instructions received to scan container images.
+2026-08-12 11:24:14.894 +00:00 [DBG] Removing LinuxApplicationLayer from active experiments
+2026-08-12 11:24:14.894 +00:00 [DBG] Setting MvnCli process detector timeout to 595 seconds.
+2026-08-12 11:24:14.894 +00:00 [DBG] Setting Npm process detector timeout to 595 seconds.
+2026-08-12 11:24:14.894 +00:00 [DBG] Setting NpmWithRoots process detector timeout to 595 seconds.
+2026-08-12 11:24:14.894 +00:00 [DBG] Setting NpmLockfile3 process detector timeout to 595 seconds.
+2026-08-12 11:24:14.894 +00:00 [DBG] Setting NuGet process detector timeout to 595 seconds.
+2026-08-12 11:24:14.894 +00:00 [DBG] Setting NuGetPackagesConfig process detector timeout to 595 seconds.
+2026-08-12 11:24:14.895 +00:00 [DBG] Setting NuGetProjectCentric process detector timeout to 595 seconds.
+2026-08-12 11:24:14.895 +00:00 [DBG] Setting MSBuildBinaryLog process detector timeout to 235 seconds.
+2026-08-12 11:24:14.895 +00:00 [DBG] Logging patterns project.assets.json for /Users/runner/work/1
+2026-08-12 11:24:14.895 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.NuGet.MSBuildBinaryLogComponentDetector
+2026-08-12 11:24:14.995 +00:00 [DBG] Logging patterns pom.xml for /Users/runner/work/1
+2026-08-12 11:24:14.995 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Maven.MvnCliComponentDetector
+2026-08-12 11:24:15.743 +00:00 [DBG] Logging patterns package.json for /Users/runner/work/1
+2026-08-12 11:24:15.743 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Npm.NpmComponentDetector
+2026-08-12 11:24:16.859 +00:00 [INF] /Users/runner/work/1/s/node_modules/flatted/cjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:16.866 +00:00 [INF] /Users/runner/work/1/s/node_modules/nanoid/async/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:16.866 +00:00 [INF] /Users/runner/work/1/s/node_modules/nanoid/non-secure/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:16.866 +00:00 [INF] /Users/runner/work/1/s/node_modules/nanoid/url-alphabet/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:16.872 +00:00 [INF] /Users/runner/work/1/s/node_modules/browserify-zlib/test/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:16.872 +00:00 [INF] /Users/runner/work/1/s/node_modules/tslib/modules/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:16.878 +00:00 [INF] /Users/runner/work/1/s/node_modules/chokidar/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:16.994 +00:00 [DBG] Logging patterns package-lock.json:npm-shrinkwrap.json:lerna.json for /Users/runner/work/1
+2026-08-12 11:24:16.995 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Npm.NpmComponentDetectorWithRoots
+2026-08-12 11:24:17.017 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/@vscode/test-web/fs-provider/package-lock.json, as it is inside a node_modules folder.
+2026-08-12 11:24:17.020 +00:00 [INF] /Users/runner/work/1/s/node_modules/html-escaper/test/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.020 +00:00 [INF] /Users/runner/work/1/s/node_modules/html-escaper/cjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.056 +00:00 [INF] /Users/runner/work/1/s/node_modules/yargs/helpers/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.089 +00:00 [INF] /Users/runner/work/1/s/node_modules/signal-exit/dist/mjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.090 +00:00 [INF] /Users/runner/work/1/s/node_modules/signal-exit/dist/cjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.092 +00:00 [INF] /Users/runner/work/1/s/node_modules/tslib/test/validateModuleExportsMatchCommonJS/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.106 +00:00 [INF] /Users/runner/work/1/s/node_modules/@ungap/structured-clone/cjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.107 +00:00 [INF] /Users/runner/work/1/s/node_modules/jackspeak/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.107 +00:00 [INF] /Users/runner/work/1/s/node_modules/jackspeak/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.116 +00:00 [DBG] Logging patterns package-lock.json:npm-shrinkwrap.json:lerna.json for /Users/runner/work/1
+2026-08-12 11:24:17.116 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Npm.NpmLockfile3Detector
+2026-08-12 11:24:17.132 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/@vscode/test-web/fs-provider/package-lock.json, as it is inside a node_modules folder.
+2026-08-12 11:24:17.133 +00:00 [INF] /Users/runner/work/1/s/node_modules/foreground-child/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.133 +00:00 [INF] /Users/runner/work/1/s/node_modules/foreground-child/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.262 +00:00 [INF] Could not parse JSON from /Users/runner/work/1/s/package-lock.json file.
+System.Text.Json.JsonException: The JSON value could not be converted to System.String. Path: $.license | LineNumber: 3 | BytePositionInLine: 15.
+ ---> System.InvalidOperationException: Cannot get the value of a token type 'StartArray' as a string.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_ExpectedString(JsonTokenType tokenType)
+   at System.Text.Json.Utf8JsonReader.GetString()
+   at System.Text.Json.Serialization.Converters.StringConverter.Read(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.ReadJsonAndSetMember(Object obj, ReadStack& state, Utf8JsonReader& reader)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, T& value, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, Utf8JsonReader& reader, Exception ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, T& value, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.Deserialize(Utf8JsonReader& reader, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at Microsoft.ComponentDetection.Detectors.Npm.NpmLockfile3Detector.ProcessLockfile(ISingleFileComponentRecorder singleFileComponentRecorder, PackageJson packageJson, JsonDocument lockfile, Int32 lockfileVersion)
+   at Microsoft.ComponentDetection.Detectors.Npm.NpmLockfileDetectorBase.OnFileFoundAsync(ProcessRequest processRequest, IDictionary`2 detectorArgs, CancellationToken cancellationToken)
+2026-08-12 11:24:17.270 +00:00 [DBG] Logging patterns *.nupkg:*.nuspec:nuget.config:paket.lock for /Users/runner/work/1
+2026-08-12 11:24:17.271 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.NuGet.NuGetComponentDetector
+2026-08-12 11:24:17.287 +00:00 [INF] /Users/runner/work/1/s/node_modules/package-json-from-dist/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.288 +00:00 [INF] /Users/runner/work/1/s/node_modules/package-json-from-dist/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.289 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/resolve/test/resolver/multirepo/lerna.json, as it is inside a node_modules folder.
+2026-08-12 11:24:17.289 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/resolve/test/resolver/multirepo/lerna.json, as it is inside a node_modules folder.
+2026-08-12 11:24:17.292 +00:00 [INF] /Users/runner/work/1/s/node_modules/minipass/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.292 +00:00 [INF] /Users/runner/work/1/s/node_modules/minipass/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.299 +00:00 [INF] /Users/runner/work/1/s/node_modules/entities/lib/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.302 +00:00 [INF] /Users/runner/work/1/s/node_modules/path-scurry/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.303 +00:00 [INF] /Users/runner/work/1/s/node_modules/path-scurry/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.309 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/dot_main/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.313 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/invalid_main/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.314 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/dot_slash_main/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.314 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/baz/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.315 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/browser_field/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.315 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/incorrect_main/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.315 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/false_main/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.320 +00:00 [INF] /Users/runner/work/1/s/node_modules/chokidar/node_modules/readdirp/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:17.320 +00:00 [DBG] Logging patterns packages.config for /Users/runner/work/1
+2026-08-12 11:24:17.321 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.NuGet.NuGetPackagesConfigDetector
+2026-08-12 11:24:17.339 +00:00 [DBG] Logging patterns project.assets.json for /Users/runner/work/1
+2026-08-12 11:24:17.339 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.NuGet.NuGetProjectModelProjectCentricComponentDetector
+2026-08-12 11:24:17.658 +00:00 [DBG] Setting PipReport process detector timeout to 595 seconds.
+2026-08-12 11:24:17.659 +00:00 [DBG] Setting Pnpm process detector timeout to 595 seconds.
+2026-08-12 11:24:17.659 +00:00 [DBG] Setting Poetry process detector timeout to 235 seconds.
+2026-08-12 11:24:17.660 +00:00 [DBG] Logging patterns poetry.lock for /Users/runner/work/1
+2026-08-12 11:24:17.660 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Poetry.PoetryComponentDetector
+2026-08-12 11:24:17.677 +00:00 [DBG] Logging patterns setup.py:requirements.txt for /Users/runner/work/1
+2026-08-12 11:24:17.678 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Pip.PipReportComponentDetector
+2026-08-12 11:24:17.806 +00:00 [DBG] Setting Ruby process detector timeout to 595 seconds.
+2026-08-12 11:24:17.852 +00:00 [DBG] Setting RustSbom process detector timeout to 595 seconds.
+2026-08-12 11:24:17.853 +00:00 [DBG] Setting Vcpkg process detector timeout to 595 seconds.
+2026-08-12 11:24:17.853 +00:00 [DBG] Setting Yarn process detector timeout to 595 seconds.
+2026-08-12 11:24:17.854 +00:00 [DBG] Setting UvLock process detector timeout to 235 seconds.
+2026-08-12 11:24:17.854 +00:00 [DBG] Logging patterns uv.lock for /Users/runner/work/1
+2026-08-12 11:24:17.854 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Uv.UvLockComponentDetector
+2026-08-12 11:24:17.856 +00:00 [DBG] Logging patterns pnpm-lock.yaml:shrinkwrap.yaml for /Users/runner/work/1
+2026-08-12 11:24:17.856 +00:00 [DBG] Logging patterns Gemfile.lock for /Users/runner/work/1
+2026-08-12 11:24:17.856 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Pnpm.PnpmComponentDetectorFactory
+2026-08-12 11:24:17.856 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Ruby.RubyComponentDetector
+2026-08-12 11:24:17.877 +00:00 [DBG] Setting CgManifest process detector timeout to 595 seconds.
+2026-08-12 11:24:17.878 +00:00 [DBG] Setting Conda process detector timeout to 235 seconds.
+2026-08-12 11:24:17.878 +00:00 [DBG] Logging patterns environment.yml:environment.yaml for /Users/runner/work/1
+2026-08-12 11:24:17.879 +00:00 [DBG] Registered Microsoft.ComponentDetection.Internal.AzureDevOps.CondaComponentDetector
+2026-08-12 11:24:17.884 +00:00 [DBG] Logging patterns Cargo.toml:Cargo.lock:*.cargo-sbom.json for /Users/runner/work/1
+2026-08-12 11:24:17.884 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Rust.RustSbomDetector
+2026-08-12 11:24:17.889 +00:00 [INF] Preparing Rust component detection
+2026-08-12 11:24:17.893 +00:00 [DBG] Logging patterns vcpkg.spdx.json:manifest-info.json for /Users/runner/work/1
+2026-08-12 11:24:17.893 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Vcpkg.VcpkgComponentDetector
+2026-08-12 11:24:17.913 +00:00 [DBG] Logging patterns yarn.lock for /Users/runner/work/1
+2026-08-12 11:24:17.913 +00:00 [DBG] Registered Microsoft.ComponentDetection.Detectors.Yarn.YarnLockComponentDetector
+2026-08-12 11:24:17.915 +00:00 [DBG] Logging patterns cgmanifest.json for /Users/runner/work/1
+2026-08-12 11:24:17.916 +00:00 [DBG] Registered Microsoft.ComponentDetection.Internal.AzureDevOps.ComponentManifestComponentDetector
+2026-08-12 11:24:17.933 +00:00 [INF] Yarn.Lock file /Users/runner/work/1/s/node_modules/uri-js/yarn.lock was found in a node_modules folder and will be skipped.
+2026-08-12 11:24:17.934 +00:00 [INF] /Users/runner/work/1/s/node_modules/@babel/runtime/helpers/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.010 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/webpack-cli/lib/utils/__tests__/test-npm-lock/package-lock.json, as it is inside a node_modules folder.
+2026-08-12 11:24:18.010 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/webpack-cli/lib/utils/__tests__/test-npm-lock/package-lock.json, as it is inside a node_modules folder.
+2026-08-12 11:24:18.010 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/webpack-cli/lib/utils/__tests__/test-both/package-lock.json, as it is inside a node_modules folder.
+2026-08-12 11:24:18.010 +00:00 [DBG] Ignoring package-lock.json at /Users/runner/work/1/s/node_modules/webpack-cli/lib/utils/__tests__/test-both/package-lock.json, as it is inside a node_modules folder.
+2026-08-12 11:24:18.043 +00:00 [INF] /Users/runner/work/1/s/node_modules/mocha/node_modules/minimatch/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.047 +00:00 [INF] /Users/runner/work/1/s/node_modules/mocha/node_modules/minimatch/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.051 +00:00 [INF] /Users/runner/work/1/s/node_modules/mocha/node_modules/glob/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.051 +00:00 [INF] Yarn.Lock file /Users/runner/work/1/s/node_modules/webpack-cli/lib/utils/__tests__/test-yarn-lock/yarn.lock was found in a node_modules folder and will be skipped.
+2026-08-12 11:24:18.055 +00:00 [INF] Yarn.Lock file /Users/runner/work/1/s/node_modules/webpack-cli/lib/utils/__tests__/test-both/yarn.lock was found in a node_modules folder and will be skipped.
+2026-08-12 11:24:18.052 +00:00 [INF] /Users/runner/work/1/s/node_modules/mocha/node_modules/glob/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.056 +00:00 [INF] /Users/runner/work/1/s/node_modules/cssstyle/node_modules/lru-cache/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.056 +00:00 [INF] /Users/runner/work/1/s/node_modules/cssstyle/node_modules/lru-cache/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.061 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/module_dir/zmodules/bbb/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.062 +00:00 [INF] /Users/runner/work/1/s/node_modules/resolve/test/resolver/symlinked/package/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.290 +00:00 [INF] /Users/runner/work/1/s/node_modules/parse5/node_modules/entities/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.290 +00:00 [INF] /Users/runner/work/1/s/node_modules/parse5/node_modules/entities/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.297 +00:00 [INF] /Users/runner/work/1/s/node_modules/path-scurry/node_modules/lru-cache/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.300 +00:00 [INF] /Users/runner/work/1/s/node_modules/path-scurry/node_modules/lru-cache/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.300 +00:00 [INF] /Users/runner/work/1/s/node_modules/@vscode/test-cli/node_modules/minimatch/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.304 +00:00 [INF] /Users/runner/work/1/s/node_modules/@vscode/test-cli/node_modules/minimatch/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.304 +00:00 [INF] /Users/runner/work/1/s/node_modules/@vscode/test-cli/node_modules/glob/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.304 +00:00 [INF] /Users/runner/work/1/s/node_modules/@vscode/test-cli/node_modules/glob/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.420 +00:00 [INF] No compatible Conda installation found on system. Conda detection will not run.
+2026-08-12 11:24:18.439 +00:00 [DBG] Setting CorextCG process detector timeout to 595 seconds.
+2026-08-12 11:24:18.439 +00:00 [DBG] Setting CppSdk process detector timeout to 595 seconds.
+2026-08-12 11:24:18.439 +00:00 [DBG] Setting NuGetCentralPackageManagement process detector timeout to 595 seconds.
+2026-08-12 11:24:18.501 +00:00 [DBG] Logging patterns officePackageList.json:packageList.inc:packageList.lst:*.csproj:*.proj:*.props:*.targets:*.vcxproj for /Users/runner/work/1
+2026-08-12 11:24:18.502 +00:00 [DBG] Registered Microsoft.ComponentDetection.Internal.AzureDevOps.CorextComponentDetector
+2026-08-12 11:24:18.520 +00:00 [DBG] Logging patterns *.c:*.cpp:*.cc:*.cxx:*.vcxproj for /Users/runner/work/1
+2026-08-12 11:24:18.521 +00:00 [DBG] Registered Microsoft.ComponentDetection.Internal.AzureDevOps.CppSdkDetector
+2026-08-12 11:24:18.574 +00:00 [INF] Skipping COM API fallback on non-Windows platform
+2026-08-12 11:24:18.575 +00:00 [INF] No MSVC toolset packages found
+2026-08-12 11:24:18.575 +00:00 [DBG] Logging patterns *packages.props:*Packages.props:*package.props:*Package.props for /Users/runner/work/1
+2026-08-12 11:24:18.576 +00:00 [DBG] Registered Microsoft.ComponentDetection.Internal.AzureDevOps.NuGetCentralPackageManagementComponentDetector
+2026-08-12 11:24:18.652 +00:00 [INF] /Users/runner/work/1/s/node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.652 +00:00 [INF] /Users/runner/work/1/s/node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.652 +00:00 [INF] /Users/runner/work/1/s/node_modules/@asamuzakjp/css-color/node_modules/lru-cache/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.654 +00:00 [INF] /Users/runner/work/1/s/node_modules/@asamuzakjp/css-color/node_modules/lru-cache/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.655 +00:00 [INF] /Users/runner/work/1/s/node_modules/@asamuzakjp/dom-selector/node_modules/lru-cache/dist/esm/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.655 +00:00 [INF] /Users/runner/work/1/s/node_modules/@asamuzakjp/dom-selector/node_modules/lru-cache/dist/commonjs/package.json does not contain a name and/or version. These are required fields for a valid package.json file. It and its dependencies will not be registered.
+2026-08-12 11:24:18.743 +00:00 [DBG] MvnCli: Maven CLI is available. Running MvnCli detection.
+2026-08-12 11:24:18.950 +00:00 [INF] Enumerated 26671 files and 3384 directories in "00:00:04.6880743"
+2026-08-12 11:24:18.963 +00:00 [DBG] Adding 0 Components from CondaLock to Experiment Group for CondaLockDetectorExperiment
+2026-08-12 11:24:18.965 +00:00 [DBG] Adding 0 Components from DotNet to Control Group for MSBuildBinaryLogDetector
+2026-08-12 11:24:18.966 +00:00 [INF] Detection mode: "FALLBACK"
+2026-08-12 11:24:18.967 +00:00 [INF] No Cargo.toml files found; ownership and metadata cache unavailable
+2026-08-12 11:24:18.967 +00:00 [INF] FALLBACK mode: Processing 0 Cargo.toml/Cargo.lock files
+2026-08-12 11:24:18.971 +00:00 [INF] Skipping corext csproj processing because no Corext Config files or manifest found
+2026-08-12 11:24:18.973 +00:00 [DBG] Adding 0 Components from NuGetProjectCentric to Control Group for MSBuildBinaryLogDetector
+2026-08-12 11:24:18.975 +00:00 [DBG] Adding 0 Components from UvLock to Experiment Group for UvLockDetectorExperiment
+2026-08-12 11:24:18.982 +00:00 [DBG] Adding 0 Components from MSBuildBinaryLog to Experiment Group for MSBuildBinaryLogDetector
+2026-08-12 11:24:18.996 +00:00 [DBG] MvnCli: Maven CLI processing complete: 0 succeeded, 0 failed out of 0 root pom.xml files. Retrieving generated dependency graphs.
+2026-08-12 11:24:20.353 +00:00 [DBG] MvnCli: Third pass (variable resolution) completed: 0 components resolved, 0 skipped due to unresolved variables
+2026-08-12 11:24:20.353 +00:00 [DBG] MvnCli: Detection completed. Method: None, FallbackReason: None, MvnCli components: 0, Static parser components: 0
+2026-08-12 11:24:23.109 +00:00 [DBG] Adding 0 Components from PipReport to Control Group for UvLockDetectorExperiment
+2026-08-12 11:24:23.110 +00:00 [DBG] Adding 0 Components from PipReport to Control Group for CondaLockDetectorExperiment
+2026-08-12 11:24:23.227 +00:00 [INF] 
+2026-08-12 11:24:23.227 +00:00 [INF] _______________________________________________________________________________________________________________________________________
+2026-08-12 11:24:23.227 +00:00 [INF] |Component Detector Id         |Detection Time                |# Components Found            |# Explicitly Referenced                 |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |CgManifest                    |1.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |CocoaPods                     |4.8 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |Conda (Beta)                  |0.62 seconds                  |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |CondaLock (Beta)              |4.8 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |CorextCG                      |0.54 seconds                  |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |CppSdk                        |0.54 seconds                  |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |DockerCompose (Beta)          |4.7 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |DockerReference (Beta)        |4.7 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |DotNet                        |4.7 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.227 +00:00 [INF] |Go                            |4.7 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.227 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Gradle                        |4.7 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Helm (Beta)                   |4.7 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Ivy (Beta)                    |4.7 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Linux                         |0.018 seconds                 |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |LinuxApplicationLayer (Beta)  |0.018 seconds                 |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |MSBuildBinaryLog (Beta)       |4.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |MvnCli                        |5.5 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Npm                           |4.1 seconds                   |975                           |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |NpmLockfile3                  |4.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |NpmWithRoots                  |4.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |NuGet                         |4.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |NuGetCentralPackageManagement |0.54 seconds                  |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |NuGetPackagesConfig           |4.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |NuGetProjectCentric           |4.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |PipReport                     |5.4 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Pnpm                          |1.3 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Poetry (Beta)                 |1.3 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Ruby                          |1.2 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |RustSbom                      |1.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |UvLock (Beta)                 |1.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Vcpkg                         |1.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Yarn                          |1.1 seconds                   |0                             |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] |Total                         |9 seconds                     |975                           |0                                       |
+2026-08-12 11:24:23.228 +00:00 [INF] |______________________________|______________________________|______________________________|________________________________________|
+2026-08-12 11:24:23.228 +00:00 [INF] 
+2026-08-12 11:24:23.230 +00:00 [INF] Detection time: 9.0174086 seconds.
+2026-08-12 11:24:24.006 +00:00 [INF] Detection Scan Manifest file: /Users/runner/work/1/a/bcde-output/bcde-output.json
+2026-08-12 11:24:24.216 +00:00 [INF] There are 975 unique components
+2026-08-12 11:24:24.218 +00:00 [DBG] Full list of discovered components:
+
+--- Component: ---
+colorette 1.2.2 - Npm
+--- Found at: ---
+/s/node_modules/colorette/package.json
+
+--- Component: ---
+escape-html 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/escape-html/package.json
+
+--- Component: ---
+@rtsao/scc 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/@rtsao/scc/package.json
+
+--- Component: ---
+unist-util-stringify-position 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/unist-util-stringify-position/package.json
+
+--- Component: ---
+cli-cursor 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/cli-cursor/package.json
+
+--- Component: ---
+css-tree 3.2.1 - Npm
+--- Found at: ---
+/s/node_modules/css-tree/package.json
+
+--- Component: ---
+yargs 17.7.2 - Npm
+--- Found at: ---
+/s/node_modules/yargs/package.json
+
+--- Component: ---
+fresh 0.5.2 - Npm
+--- Found at: ---
+/s/node_modules/fresh/package.json
+
+--- Component: ---
+picomatch 2.3.2 - Npm
+--- Found at: ---
+/s/node_modules/picomatch/package.json
+
+--- Component: ---
+acorn-import-phases 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/acorn-import-phases/package.json
+
+--- Component: ---
+fill-range 7.1.1 - Npm
+--- Found at: ---
+/s/node_modules/fill-range/package.json
+
+--- Component: ---
+fs-mkdirp-stream 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/fs-mkdirp-stream/package.json
+
+--- Component: ---
+supports-color 8.1.1 - Npm
+--- Found at: ---
+/s/node_modules/mocha/node_modules/supports-color/package.json
+/s/node_modules/jest-worker/node_modules/supports-color/package.json
+
+--- Component: ---
+he 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/he/package.json
+
+--- Component: ---
+stdin-discarder 0.2.2 - Npm
+--- Found at: ---
+/s/node_modules/stdin-discarder/package.json
+
+--- Component: ---
+@webpack-cli/info 1.2.2 - Npm
+--- Found at: ---
+/s/node_modules/@webpack-cli/info/package.json
+
+--- Component: ---
+@types/yargs-parser 20.2.0 - Npm
+--- Found at: ---
+/s/node_modules/@types/yargs-parser/package.json
+
+--- Component: ---
+ajv-keywords 5.1.0 - Npm
+--- Found at: ---
+/s/node_modules/webpack/node_modules/ajv-keywords/package.json
+/s/node_modules/terser-webpack-plugin/node_modules/ajv-keywords/package.json
+
+--- Component: ---
+@sinonjs/text-encoding 0.7.1 - Npm
+--- Found at: ---
+/s/node_modules/@sinonjs/text-encoding/package.json
+
+--- Component: ---
+cockatiel 3.1.1 - Npm
+--- Found at: ---
+/s/node_modules/cockatiel/package.json
+
+--- Component: ---
+fast-uri 3.1.5 - Npm
+--- Found at: ---
+/s/node_modules/fast-uri/package.json
+
+--- Component: ---
+is-regex 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/is-regex/package.json
+
+--- Component: ---
+set-function-name 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/set-function-name/package.json
+
+--- Component: ---
+yn 3.1.1 - Npm
+--- Found at: ---
+/s/node_modules/yn/package.json
+
+--- Component: ---
+is-plain-object 2.0.4 - Npm
+--- Found at: ---
+/s/node_modules/is-plain-object/package.json
+
+--- Component: ---
+mkdirp 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/mkdirp/package.json
+
+--- Component: ---
+is-windows 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/is-windows/package.json
+
+--- Component: ---
+@vscode/test-web 0.0.71 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-web/package.json
+
+--- Component: ---
+safe-array-concat 1.1.3 - Npm
+--- Found at: ---
+/s/node_modules/safe-array-concat/package.json
+
+--- Component: ---
+property-information 7.1.0 - Npm
+--- Found at: ---
+/s/node_modules/property-information/package.json
+
+--- Component: ---
+function-bind 1.1.2 - Npm
+--- Found at: ---
+/s/node_modules/set-function-length/node_modules/function-bind/package.json
+/s/node_modules/get-intrinsic/node_modules/function-bind/package.json
+/s/node_modules/hasown/node_modules/function-bind/package.json
+/s/node_modules/call-bind-apply-helpers/node_modules/function-bind/package.json
+
+--- Component: ---
+mime-db 1.54.0 - Npm
+--- Found at: ---
+/s/node_modules/koa/node_modules/mime-db/package.json
+/s/node_modules/type-is/node_modules/mime-db/package.json
+
+--- Component: ---
+typed-array-buffer 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/typed-array-buffer/package.json
+
+--- Component: ---
+@nodelib/fs.stat 2.0.4 - Npm
+--- Found at: ---
+/s/node_modules/@nodelib/fs.stat/package.json
+
+--- Component: ---
+@types/istanbul-lib-coverage 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/@types/istanbul-lib-coverage/package.json
+
+--- Component: ---
+is-unicode-supported 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/log-symbols/node_modules/is-unicode-supported/package.json
+
+--- Component: ---
+object.values 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/object.values/package.json
+
+--- Component: ---
+@microsoft/applicationinsights-web-basic 3.4.1 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/applicationinsights-web-basic/package.json
+
+--- Component: ---
+isobject 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/isobject/package.json
+
+--- Component: ---
+lru-cache 4.1.5 - Npm
+--- Found at: ---
+/s/node_modules/editorconfig/node_modules/lru-cache/package.json
+
+--- Component: ---
+deep-extend 0.6.0 - Npm
+--- Found at: ---
+/s/node_modules/deep-extend/package.json
+
+--- Component: ---
+typed-array-byte-length 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/typed-array-byte-length/package.json
+
+--- Component: ---
+@jridgewell/resolve-uri 3.1.2 - Npm
+--- Found at: ---
+/s/node_modules/v8-to-istanbul/node_modules/@jridgewell/resolve-uri/package.json
+/s/node_modules/@jridgewell/trace-mapping/node_modules/@jridgewell/resolve-uri/package.json
+
+--- Component: ---
+make-dir 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/make-dir/package.json
+
+--- Component: ---
+bn.js 4.12.3 - Npm
+--- Found at: ---
+/s/node_modules/bn.js/package.json
+
+--- Component: ---
+@types/hast 3.0.4 - Npm
+--- Found at: ---
+/s/node_modules/@types/hast/package.json
+
+--- Component: ---
+resolve-cwd 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve-cwd/package.json
+
+--- Component: ---
+koa 3.1.2 - Npm
+--- Found at: ---
+/s/node_modules/koa/package.json
+
+--- Component: ---
+@eslint/eslintrc 3.3.1 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/eslintrc/package.json
+
+--- Component: ---
+readable-stream 3.6.0 - Npm
+--- Found at: ---
+/s/node_modules/streamfilter/node_modules/readable-stream/package.json
+/s/node_modules/stream-browserify/node_modules/readable-stream/package.json
+/s/node_modules/stream-http/node_modules/readable-stream/package.json
+
+--- Component: ---
+bn.js 5.2.3 - Npm
+--- Found at: ---
+/s/node_modules/browserify-sign/node_modules/bn.js/package.json
+/s/node_modules/browserify-rsa/node_modules/bn.js/package.json
+
+--- Component: ---
+nise 4.1.0 - Npm
+--- Found at: ---
+/s/node_modules/nise/package.json
+
+--- Component: ---
+log-symbols 4.1.0 - Npm
+--- Found at: ---
+/s/node_modules/log-symbols/package.json
+
+--- Component: ---
+graceful-fs 4.2.11 - Npm
+--- Found at: ---
+/s/node_modules/graceful-fs/package.json
+
+--- Component: ---
+object.groupby 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/object.groupby/package.json
+
+--- Component: ---
+@octokit/endpoint 11.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/endpoint/package.json
+
+--- Component: ---
+depd 1.1.2 - Npm
+--- Found at: ---
+/s/node_modules/http-errors/node_modules/depd/package.json
+/s/node_modules/resolve-path/node_modules/depd/package.json
+
+--- Component: ---
+path-dirname 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/path-dirname/package.json
+
+--- Component: ---
+typescript-eslint 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/typescript-eslint/package.json
+
+--- Component: ---
+has-property-descriptors 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/has-property-descriptors/package.json
+
+--- Component: ---
+ansi-colors 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/plugin-error/node_modules/ansi-colors/package.json
+
+--- Component: ---
+object.assign 4.1.7 - Npm
+--- Found at: ---
+/s/node_modules/es-abstract/node_modules/object.assign/package.json
+
+--- Component: ---
+lru-cache 11.2.6 - Npm
+--- Found at: ---
+/s/node_modules/@asamuzakjp/css-color/node_modules/lru-cache/package.json
+/s/node_modules/cssstyle/node_modules/lru-cache/package.json
+/s/node_modules/@asamuzakjp/dom-selector/node_modules/lru-cache/package.json
+
+--- Component: ---
+timers-browserify 2.0.12 - Npm
+--- Found at: ---
+/s/node_modules/timers-browserify/package.json
+
+--- Component: ---
+unist-util-is 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/unist-util-is/package.json
+
+--- Component: ---
+create-require 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/create-require/package.json
+
+--- Component: ---
+p-map 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/p-map/package.json
+
+--- Component: ---
+@nodelib/fs.scandir 2.1.4 - Npm
+--- Found at: ---
+/s/node_modules/@nodelib/fs.scandir/package.json
+
+--- Component: ---
+media-typer 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/media-typer/package.json
+
+--- Component: ---
+bidi-js 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/bidi-js/package.json
+
+--- Component: ---
+koa-static 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/koa-static/package.json
+
+--- Component: ---
+react 16.14.0 - Npm
+--- Found at: ---
+/s/node_modules/react/package.json
+
+--- Component: ---
+@webassemblyjs/wasm-opt 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/wasm-opt/package.json
+
+--- Component: ---
+esquery 1.6.0 - Npm
+--- Found at: ---
+/s/node_modules/esquery/package.json
+
+--- Component: ---
+ljharb-monorepo-symlink-test 0.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve/test/resolver/multirepo/package.json
+
+--- Component: ---
+prompts 2.4.2 - Npm
+--- Found at: ---
+/s/node_modules/prompts/package.json
+
+--- Component: ---
+wait-for-expect 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/wait-for-expect/package.json
+
+--- Component: ---
+p-limit 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/p-limit/package.json
+
+--- Component: ---
+duplexify 3.7.1 - Npm
+--- Found at: ---
+/s/node_modules/duplexify/package.json
+
+--- Component: ---
+is-shared-array-buffer 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/is-shared-array-buffer/package.json
+
+--- Component: ---
+zen-observable 0.8.15 - Npm
+--- Found at: ---
+/s/node_modules/zen-observable/package.json
+
+--- Component: ---
+locate-path 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/locate-path/package.json
+
+--- Component: ---
+is-set 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/is-set/package.json
+
+--- Component: ---
+vinyl 2.2.1 - Npm
+--- Found at: ---
+/s/node_modules/vinyl/package.json
+
+--- Component: ---
+set-proto 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/set-proto/package.json
+
+--- Component: ---
+emoji-regex 8.0.0 - Npm
+--- Found at: ---
+/s/node_modules/emoji-regex/package.json
+
+--- Component: ---
+ansi-regex 4.1.1 - Npm
+--- Found at: ---
+/s/node_modules/pretty-format/node_modules/ansi-regex/package.json
+
+--- Component: ---
+@jridgewell/resolve-uri 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/@jridgewell/resolve-uri/package.json
+
+--- Component: ---
+@webassemblyjs/leb128 1.13.2 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/leb128/package.json
+
+--- Component: ---
+simple-html-tokenizer 0.1.1 - Npm
+--- Found at: ---
+/s/node_modules/simple-html-tokenizer/package.json
+
+--- Component: ---
+on-headers 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/on-headers/package.json
+
+--- Component: ---
+flatted 3.4.2 - Npm
+--- Found at: ---
+/s/node_modules/flatted/package.json
+
+--- Component: ---
+yallist 2.1.2 - Npm
+--- Found at: ---
+/s/node_modules/editorconfig/node_modules/yallist/package.json
+
+--- Component: ---
+supports-color 9.4.0 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-cli/node_modules/supports-color/package.json
+
+--- Component: ---
+brace-expansion 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion/package.json
+/s/node_modules/mocha/node_modules/brace-expansion/package.json
+/s/node_modules/@vscode/test-cli/node_modules/brace-expansion/package.json
+
+--- Component: ---
+tar-fs 3.1.2 - Npm
+--- Found at: ---
+/s/node_modules/tar-fs/package.json
+
+--- Component: ---
+emoji-regex 9.2.2 - Npm
+--- Found at: ---
+/s/node_modules/@isaacs/cliui/node_modules/emoji-regex/package.json
+
+--- Component: ---
+@esbuild/darwin-x64 0.28.1 - Npm
+--- Found at: ---
+/s/node_modules/@esbuild/darwin-x64/package.json
+
+--- Component: ---
+readdirp 4.1.2 - Npm
+--- Found at: ---
+/s/node_modules/chokidar/node_modules/readdirp/package.json
+
+--- Component: ---
+serialize-javascript 7.0.5 - Npm
+--- Found at: ---
+/s/node_modules/serialize-javascript/package.json
+
+--- Component: ---
+minimalistic-assert 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/minimalistic-assert/package.json
+
+--- Component: ---
+braces 3.0.3 - Npm
+--- Found at: ---
+/s/node_modules/braces/package.json
+
+--- Component: ---
+vscode-tas-client 0.1.84 - Npm
+--- Found at: ---
+/s/node_modules/vscode-tas-client/package.json
+
+--- Component: ---
+@typescript-eslint/utils 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/utils/package.json
+
+--- Component: ---
+create-hash 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/create-hash/package.json
+
+--- Component: ---
+resolve-path 1.4.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve-path/package.json
+
+--- Component: ---
+array-includes 3.1.9 - Npm
+--- Found at: ---
+/s/node_modules/array-includes/package.json
+
+--- Component: ---
+@microsoft/applicationinsights-channel-js 3.4.1 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/applicationinsights-channel-js/package.json
+
+--- Component: ---
+vscode-uri 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/vscode-uri/package.json
+
+--- Component: ---
+glob 7.1.6 - Npm
+--- Found at: ---
+/s/node_modules/glob/package.json
+
+--- Component: ---
+is-deflate 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-deflate/package.json
+
+--- Component: ---
+flat-cache 4.0.1 - Npm
+--- Found at: ---
+/s/node_modules/flat-cache/package.json
+
+--- Component: ---
+@types/yargs 13.0.11 - Npm
+--- Found at: ---
+/s/node_modules/@types/yargs/package.json
+
+--- Component: ---
+@asamuzakjp/css-color 5.0.1 - Npm
+--- Found at: ---
+/s/node_modules/@asamuzakjp/css-color/package.json
+
+--- Component: ---
+@tsconfig/node10 1.0.11 - Npm
+--- Found at: ---
+/s/node_modules/@tsconfig/node10/package.json
+
+--- Component: ---
+@types/vscode 1.103.0 - Npm
+--- Found at: ---
+/s/node_modules/@types/vscode/package.json
+
+--- Component: ---
+tr46 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/tr46/package.json
+
+--- Component: ---
+hast-util-whitespace 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/hast-util-whitespace/package.json
+
+--- Component: ---
+basic-auth 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/basic-auth/package.json
+
+--- Component: ---
+optimism 0.10.3 - Npm
+--- Found at: ---
+/s/node_modules/optimism/package.json
+
+--- Component: ---
+is-boolean-object 1.2.2 - Npm
+--- Found at: ---
+/s/node_modules/is-boolean-object/package.json
+
+--- Component: ---
+@jridgewell/trace-mapping 0.3.9 - Npm
+--- Found at: ---
+/s/node_modules/@cspotcode/source-map-support/node_modules/@jridgewell/trace-mapping/package.json
+
+--- Component: ---
+import-local 3.0.2 - Npm
+--- Found at: ---
+/s/node_modules/import-local/package.json
+
+--- Component: ---
+@wry/equality 0.1.11 - Npm
+--- Found at: ---
+/s/node_modules/@wry/equality/package.json
+
+--- Component: ---
+micromark-util-sanitize-uri 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/micromark-util-sanitize-uri/package.json
+
+--- Component: ---
+json5 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/loader-utils/node_modules/json5/package.json
+/s/node_modules/tsconfig-paths/node_modules/json5/package.json
+
+--- Component: ---
+c8 9.1.0 - Npm
+--- Found at: ---
+/s/node_modules/c8/package.json
+
+--- Component: ---
+ansi-wrap 0.1.0 - Npm
+--- Found at: ---
+/s/node_modules/ansi-wrap/package.json
+
+--- Component: ---
+universal-user-agent 7.0.3 - Npm
+--- Found at: ---
+/s/node_modules/universal-user-agent/package.json
+
+--- Component: ---
+json-stable-stringify-without-jsonify 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/json-stable-stringify-without-jsonify/package.json
+
+--- Component: ---
+schema-utils 3.3.0 - Npm
+--- Found at: ---
+/s/node_modules/schema-utils/package.json
+
+--- Component: ---
+mdn-data 2.27.1 - Npm
+--- Found at: ---
+/s/node_modules/mdn-data/package.json
+
+--- Component: ---
+test-exclude 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/test-exclude/package.json
+
+--- Component: ---
+@webassemblyjs/ast 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/ast/package.json
+
+--- Component: ---
+miller-rabin 4.0.1 - Npm
+--- Found at: ---
+/s/node_modules/miller-rabin/package.json
+
+--- Component: ---
+@types/react 16.14.5 - Npm
+--- Found at: ---
+/s/node_modules/@types/react/package.json
+
+--- Component: ---
+eslint-import-resolver-node 0.3.9 - Npm
+--- Found at: ---
+/s/node_modules/eslint-import-resolver-node/package.json
+
+--- Component: ---
+postcss-value-parser 4.2.0 - Npm
+--- Found at: ---
+/s/node_modules/postcss-value-parser/package.json
+
+--- Component: ---
+is-callable 1.2.7 - Npm
+--- Found at: ---
+/s/node_modules/is-callable/package.json
+
+--- Component: ---
+inherits 2.0.4 - Npm
+--- Found at: ---
+/s/node_modules/inherits/package.json
+
+--- Component: ---
+has-flag 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/command-line-usage/node_modules/has-flag/package.json
+
+--- Component: ---
+is-buffer 1.1.6 - Npm
+--- Found at: ---
+/s/node_modules/is-buffer/package.json
+
+--- Component: ---
+fast-fifo 1.3.2 - Npm
+--- Found at: ---
+/s/node_modules/fast-fifo/package.json
+
+--- Component: ---
+caniuse-lite 1.0.30001769 - Npm
+--- Found at: ---
+/s/node_modules/caniuse-lite/package.json
+
+--- Component: ---
+public-encrypt 4.0.3 - Npm
+--- Found at: ---
+/s/node_modules/public-encrypt/package.json
+
+--- Component: ---
+resolve-pkg-maps 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve-pkg-maps/package.json
+
+--- Component: ---
+pumpify 1.5.1 - Npm
+--- Found at: ---
+/s/node_modules/pumpify/package.json
+
+--- Component: ---
+punycode 2.3.1 - Npm
+--- Found at: ---
+/s/node_modules/punycode/package.json
+
+--- Component: ---
+temporal-polyfill 0.3.0 - Npm
+--- Found at: ---
+/s/node_modules/temporal-polyfill/package.json
+
+--- Component: ---
+string-width 7.2.0 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/string-width/package.json
+
+--- Component: ---
+p-limit 2.3.0 - Npm
+--- Found at: ---
+/s/node_modules/pkg-dir/node_modules/p-limit/package.json
+
+--- Component: ---
+http-proxy-agent 7.0.2 - Npm
+--- Found at: ---
+/s/node_modules/http-proxy-agent/package.json
+
+--- Component: ---
+is-string 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/is-string/package.json
+
+--- Component: ---
+is-valid-glob 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-valid-glob/package.json
+
+--- Component: ---
+require-from-string 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/require-from-string/package.json
+
+--- Component: ---
+convert-source-map 1.8.0 - Npm
+--- Found at: ---
+/s/node_modules/convert-source-map/package.json
+
+--- Component: ---
+ts-node 10.9.2 - Npm
+--- Found at: ---
+/s/node_modules/ts-node/package.json
+
+--- Component: ---
+is-plain-obj 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/is-plain-obj/package.json
+
+--- Component: ---
+ajv 8.18.0 - Npm
+--- Found at: ---
+/s/node_modules/terser-webpack-plugin/node_modules/ajv/package.json
+/s/node_modules/webpack/node_modules/ajv/package.json
+/s/node_modules/ajv-formats/node_modules/ajv/package.json
+
+--- Component: ---
+is-extendable 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/is-extendable/package.json
+
+--- Component: ---
+pbkdf2 3.1.5 - Npm
+--- Found at: ---
+/s/node_modules/pbkdf2/package.json
+
+--- Component: ---
+events 3.2.0 - Npm
+--- Found at: ---
+/s/node_modules/events/package.json
+
+--- Component: ---
+es-object-atoms 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/es-object-atoms/package.json
+
+--- Component: ---
+update-browserslist-db 1.2.3 - Npm
+--- Found at: ---
+/s/node_modules/update-browserslist-db/package.json
+
+--- Component: ---
+es-shim-unscopables 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/es-shim-unscopables/package.json
+
+--- Component: ---
+ansi-regex 6.2.2 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/ansi-regex/package.json
+/s/node_modules/@isaacs/cliui/node_modules/ansi-regex/package.json
+
+--- Component: ---
+mime-types 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/koa/node_modules/mime-types/package.json
+/s/node_modules/type-is/node_modules/mime-types/package.json
+
+--- Component: ---
+is-data-view 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/is-data-view/package.json
+
+--- Component: ---
+node-abort-controller 3.1.1 - Npm
+--- Found at: ---
+/s/node_modules/node-abort-controller/package.json
+
+--- Component: ---
+unrs-resolver 1.11.1 - Npm
+--- Found at: ---
+/s/node_modules/unrs-resolver/package.json
+
+--- Component: ---
+get-intrinsic 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/get-intrinsic/package.json
+
+--- Component: ---
+@vscode/test-cli 0.0.11 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-cli/package.json
+
+--- Component: ---
+is-stream 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-stream/package.json
+
+--- Component: ---
+to-buffer 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/to-buffer/package.json
+
+--- Component: ---
+escape-string-regexp 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/escape-string-regexp/package.json
+
+--- Component: ---
+typed-array-length 1.0.7 - Npm
+--- Found at: ---
+/s/node_modules/typed-array-length/package.json
+
+--- Component: ---
+html-void-elements 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/html-void-elements/package.json
+
+--- Component: ---
+es6-object-assign 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/es6-object-assign/package.json
+
+--- Component: ---
+globalthis 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/globalthis/package.json
+
+--- Component: ---
+@shikijs/monaco 3.7.0 - Npm
+--- Found at: ---
+/s/node_modules/@shikijs/monaco/package.json
+
+--- Component: ---
+resolve-from 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve-from/package.json
+
+--- Component: ---
+get-tsconfig 4.11.0 - Npm
+--- Found at: ---
+/s/node_modules/get-tsconfig/package.json
+
+--- Component: ---
+is-typed-array 1.1.15 - Npm
+--- Found at: ---
+/s/node_modules/is-typed-array/package.json
+
+--- Component: ---
+brace-expansion 1.1.13 - Npm
+--- Found at: ---
+/s/node_modules/brace-expansion/package.json
+
+--- Component: ---
+decimal.js 10.6.0 - Npm
+--- Found at: ---
+/s/node_modules/decimal.js/package.json
+
+--- Component: ---
+postcss-modules-extract-imports 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/postcss-modules-extract-imports/package.json
+
+--- Component: ---
+whatwg-mimetype 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/whatwg-mimetype/package.json
+
+--- Component: ---
+end-of-stream 1.4.4 - Npm
+--- Found at: ---
+/s/node_modules/end-of-stream/package.json
+
+--- Component: ---
+is-extglob 2.1.1 - Npm
+--- Found at: ---
+/s/node_modules/is-extglob/package.json
+
+--- Component: ---
+@asamuzakjp/nwsapi 2.3.9 - Npm
+--- Found at: ---
+/s/node_modules/@asamuzakjp/nwsapi/package.json
+
+--- Component: ---
+webidl-conversions 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/node-fetch/node_modules/webidl-conversions/package.json
+
+--- Component: ---
+@types/eslint-scope 3.7.7 - Npm
+--- Found at: ---
+/s/node_modules/@types/eslint-scope/package.json
+
+--- Component: ---
+flat 5.0.2 - Npm
+--- Found at: ---
+/s/node_modules/flat/package.json
+
+--- Component: ---
+is-path-inside 3.0.3 - Npm
+--- Found at: ---
+/s/node_modules/is-path-inside/package.json
+
+--- Component: ---
+define-data-property 1.1.4 - Npm
+--- Found at: ---
+/s/node_modules/define-data-property/package.json
+
+--- Component: ---
+@octokit/core 7.0.3 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/core/package.json
+
+--- Component: ---
+is-arrayish 0.2.1 - Npm
+--- Found at: ---
+/s/node_modules/is-arrayish/package.json
+
+--- Component: ---
+@eslint/config-helpers 0.3.1 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/config-helpers/package.json
+
+--- Component: ---
+stream-combiner 0.2.2 - Npm
+--- Found at: ---
+/s/node_modules/stream-combiner/package.json
+
+--- Component: ---
+csstype 3.0.7 - Npm
+--- Found at: ---
+/s/node_modules/csstype/package.json
+
+--- Component: ---
+file-entry-cache 8.0.0 - Npm
+--- Found at: ---
+/s/node_modules/file-entry-cache/package.json
+
+--- Component: ---
+symbol-observable 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/symbol-observable/package.json
+
+--- Component: ---
+is-symbol 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/es-to-primitive/node_modules/is-symbol/package.json
+/s/node_modules/which-boxed-primitive/node_modules/is-symbol/package.json
+
+--- Component: ---
+object-assign 4.1.1 - Npm
+--- Found at: ---
+/s/node_modules/object-assign/package.json
+
+--- Component: ---
+@typescript-eslint/types 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/types/package.json
+
+--- Component: ---
+string_decoder 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/string_decoder/package.json
+
+--- Component: ---
+@octokit/plugin-rest-endpoint-methods 16.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/plugin-rest-endpoint-methods/package.json
+
+--- Component: ---
+p-locate 4.1.0 - Npm
+--- Found at: ---
+/s/node_modules/pkg-dir/node_modules/p-locate/package.json
+
+--- Component: ---
+pause-stream 0.0.11 - Npm
+--- Found at: ---
+/s/node_modules/pause-stream/package.json
+
+--- Component: ---
+tunnel 0.0.6 - Npm
+--- Found at: ---
+/s/node_modules/tunnel/package.json
+
+--- Component: ---
+tar-stream 3.1.7 - Npm
+--- Found at: ---
+/s/node_modules/tar-stream/package.json
+
+--- Component: ---
+@webassemblyjs/utf8 1.13.2 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/utf8/package.json
+
+--- Component: ---
+jsdom-global 3.0.2 - Npm
+--- Found at: ---
+/s/node_modules/jsdom-global/package.json
+
+--- Component: ---
+@microsoft/applicationinsights-common 3.4.1 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/applicationinsights-common/package.json
+
+--- Component: ---
+@xtuc/long 4.2.2 - Npm
+--- Found at: ---
+/s/node_modules/@xtuc/long/package.json
+
+--- Component: ---
+es-to-primitive 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/es-to-primitive/package.json
+
+--- Component: ---
+cliui 8.0.1 - Npm
+--- Found at: ---
+/s/node_modules/cliui/package.json
+
+--- Component: ---
+table-layout 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/table-layout/package.json
+
+--- Component: ---
+@humanwhocodes/module-importer 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/@humanwhocodes/module-importer/package.json
+
+--- Component: ---
+setprototypeof 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve-path/node_modules/setprototypeof/package.json
+
+--- Component: ---
+is-interactive 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-interactive/package.json
+
+--- Component: ---
+assert 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/assert/package.json
+
+--- Component: ---
+@ungap/structured-clone 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/@ungap/structured-clone/package.json
+
+--- Component: ---
+js-tokens 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/js-tokens/package.json
+
+--- Component: ---
+is-absolute 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-absolute/package.json
+
+--- Component: ---
+json-schema-traverse 0.4.1 - Npm
+--- Found at: ---
+/s/node_modules/json-schema-traverse/package.json
+
+--- Component: ---
+strip-final-newline 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/strip-final-newline/package.json
+
+--- Component: ---
+is-weakref 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/is-weakref/package.json
+
+--- Component: ---
+loader-utils 1.4.2 - Npm
+--- Found at: ---
+/s/node_modules/loader-utils/package.json
+
+--- Component: ---
+minipass 7.1.2 - Npm
+--- Found at: ---
+/s/node_modules/minipass/package.json
+
+--- Component: ---
+debounce 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/debounce/package.json
+
+--- Component: ---
+is-number-object 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/is-number-object/package.json
+
+--- Component: ---
+@eslint/config-array 0.21.0 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/config-array/package.json
+
+--- Component: ---
+lines-and-columns 1.1.6 - Npm
+--- Found at: ---
+/s/node_modules/lines-and-columns/package.json
+
+--- Component: ---
+@webassemblyjs/wasm-gen 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/wasm-gen/package.json
+
+--- Component: ---
+ansi-styles 3.2.1 - Npm
+--- Found at: ---
+/s/node_modules/pretty-format/node_modules/ansi-styles/package.json
+/s/node_modules/command-line-usage/node_modules/ansi-styles/package.json
+
+--- Component: ---
+jackspeak 3.4.3 - Npm
+--- Found at: ---
+/s/node_modules/jackspeak/package.json
+
+--- Component: ---
+yargs-unparser 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/yargs-unparser/package.json
+
+--- Component: ---
+encodeurl 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/encodeurl/package.json
+
+--- Component: ---
+buffer-xor 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/buffer-xor/package.json
+
+--- Component: ---
+@types/glob 7.1.3 - Npm
+--- Found at: ---
+/s/node_modules/@types/glob/package.json
+
+--- Component: ---
+glob 10.5.0 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-cli/node_modules/glob/package.json
+/s/node_modules/mocha/node_modules/glob/package.json
+
+--- Component: ---
+core-util-is 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/core-util-is/package.json
+
+--- Component: ---
+@types/js-yaml 4.0.9 - Npm
+--- Found at: ---
+/s/node_modules/@types/js-yaml/package.json
+
+--- Component: ---
+jszip 3.10.1 - Npm
+--- Found at: ---
+/s/node_modules/jszip/package.json
+
+--- Component: ---
+whatwg-url 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/node-fetch/node_modules/whatwg-url/package.json
+
+--- Component: ---
+parse-json 5.2.0 - Npm
+--- Found at: ---
+/s/node_modules/parse-json/package.json
+
+--- Component: ---
+signal-exit 3.0.3 - Npm
+--- Found at: ---
+/s/node_modules/execa/node_modules/signal-exit/package.json
+
+--- Component: ---
+@koa/cors 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@koa/cors/package.json
+
+--- Component: ---
+wordwrapjs 4.0.1 - Npm
+--- Found at: ---
+/s/node_modules/wordwrapjs/package.json
+
+--- Component: ---
+ansi-regex 5.0.1 - Npm
+--- Found at: ---
+/s/node_modules/ansi-regex/package.json
+
+--- Component: ---
+is-utf8 0.2.1 - Npm
+--- Found at: ---
+/s/node_modules/is-utf8/package.json
+
+--- Component: ---
+shebang-regex 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/shebang-regex/package.json
+
+--- Component: ---
+leven 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/leven/package.json
+
+--- Component: ---
+is-negated-glob 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-negated-glob/package.json
+
+--- Component: ---
+binary-extensions 2.3.0 - Npm
+--- Found at: ---
+/s/node_modules/binary-extensions/package.json
+
+--- Component: ---
+postcss 8.5.24 - Npm
+--- Found at: ---
+/s/node_modules/postcss/package.json
+
+--- Component: ---
+is-generator-function 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/is-generator-function/package.json
+
+--- Component: ---
+lead 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/lead/package.json
+
+--- Component: ---
+run-parallel 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/run-parallel/package.json
+
+--- Component: ---
+find-up 4.1.0 - Npm
+--- Found at: ---
+/s/node_modules/pkg-dir/node_modules/find-up/package.json
+
+--- Component: ---
+escape-string-regexp 1.0.5 - Npm
+--- Found at: ---
+/s/node_modules/command-line-usage/node_modules/escape-string-regexp/package.json
+
+--- Component: ---
+big.js 5.2.2 - Npm
+--- Found at: ---
+/s/node_modules/big.js/package.json
+
+--- Component: ---
+pump 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/pumpify/node_modules/pump/package.json
+
+--- Component: ---
+@eslint/object-schema 2.1.6 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/object-schema/package.json
+
+--- Component: ---
+espree 10.4.0 - Npm
+--- Found at: ---
+/s/node_modules/espree/package.json
+
+--- Component: ---
+@babel/runtime 7.28.6 - Npm
+--- Found at: ---
+/s/node_modules/@babel/runtime/package.json
+
+--- Component: ---
+to-absolute-glob 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/to-absolute-glob/package.json
+
+--- Component: ---
+apollo-link-context 1.0.20 - Npm
+--- Found at: ---
+/s/node_modules/apollo-link-context/package.json
+
+--- Component: ---
+string-width 4.2.3 - Npm
+--- Found at: ---
+/s/node_modules/string-width-cjs/package.json
+/s/node_modules/string-width/package.json
+
+--- Component: ---
+isarray 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/readable-stream/node_modules/isarray/package.json
+
+--- Component: ---
+strip-ansi 6.0.1 - Npm
+--- Found at: ---
+/s/node_modules/strip-ansi/package.json
+/s/node_modules/strip-ansi-cjs/package.json
+
+--- Component: ---
+depd 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/depd/package.json
+
+--- Component: ---
+ansi-styles 6.2.3 - Npm
+--- Found at: ---
+/s/node_modules/@isaacs/cliui/node_modules/ansi-styles/package.json
+
+--- Component: ---
+chokidar 4.0.3 - Npm
+--- Found at: ---
+/s/node_modules/chokidar/package.json
+
+--- Component: ---
+minimist 1.2.7 - Npm
+--- Found at: ---
+/s/node_modules/minimist/package.json
+
+--- Component: ---
+levn 0.4.1 - Npm
+--- Found at: ---
+/s/node_modules/levn/package.json
+
+--- Component: ---
+fast-deep-equal 3.1.3 - Npm
+--- Found at: ---
+/s/node_modules/fast-deep-equal/package.json
+
+--- Component: ---
+apollo-link-error 1.1.13 - Npm
+--- Found at: ---
+/s/node_modules/apollo-link-error/package.json
+
+--- Component: ---
+normalize-path 2.1.1 - Npm
+--- Found at: ---
+/s/node_modules/vinyl-sourcemap/node_modules/normalize-path/package.json
+
+--- Component: ---
+glob-stream 6.1.0 - Npm
+--- Found at: ---
+/s/node_modules/glob-stream/package.json
+
+--- Component: ---
+isarray 2.0.5 - Npm
+--- Found at: ---
+/s/node_modules/isarray/package.json
+
+--- Component: ---
+safe-buffer 5.1.2 - Npm
+--- Found at: ---
+/s/node_modules/readable-stream/node_modules/safe-buffer/package.json
+/s/node_modules/convert-source-map/node_modules/safe-buffer/package.json
+/s/node_modules/basic-auth/node_modules/safe-buffer/package.json
+
+--- Component: ---
+buffer-from 1.1.2 - Npm
+--- Found at: ---
+/s/node_modules/buffer-from/package.json
+
+--- Component: ---
+eslint-module-utils 2.12.1 - Npm
+--- Found at: ---
+/s/node_modules/eslint-module-utils/package.json
+
+--- Component: ---
+browserify-zlib 0.1.4 - Npm
+--- Found at: ---
+/s/node_modules/browserify-zlib/package.json
+
+--- Component: ---
+supports-color 5.5.0 - Npm
+--- Found at: ---
+/s/node_modules/command-line-usage/node_modules/supports-color/package.json
+
+--- Component: ---
+@webassemblyjs/helper-wasm-section 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/helper-wasm-section/package.json
+
+--- Component: ---
+parent-module 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/parent-module/package.json
+
+--- Component: ---
+gulp-filter 7.0.0 - Npm
+--- Found at: ---
+/s/node_modules/gulp-filter/package.json
+
+--- Component: ---
+character-entities-legacy 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/character-entities-legacy/package.json
+
+--- Component: ---
+mimic-fn 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/mimic-fn/package.json
+
+--- Component: ---
+chrome-trace-event 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/chrome-trace-event/package.json
+
+--- Component: ---
+base64-js 1.5.1 - Npm
+--- Found at: ---
+/s/node_modules/base64-js/package.json
+
+--- Component: ---
+picocolors 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/picocolors/package.json
+
+--- Component: ---
+browserify-sign 4.2.5 - Npm
+--- Found at: ---
+/s/node_modules/browserify-sign/package.json
+
+--- Component: ---
+@typescript-eslint/tsconfig-utils 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/tsconfig-utils/package.json
+
+--- Component: ---
+@webassemblyjs/floating-point-hex-parser 1.13.2 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/floating-point-hex-parser/package.json
+
+--- Component: ---
+color-convert 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/color-convert/package.json
+
+--- Component: ---
+apollo-link-http 1.5.17 - Npm
+--- Found at: ---
+/s/node_modules/apollo-link-http/package.json
+
+--- Component: ---
+https-proxy-agent 7.0.6 - Npm
+--- Found at: ---
+/s/node_modules/https-proxy-agent/package.json
+
+--- Component: ---
+get-proto 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/get-proto/package.json
+
+--- Component: ---
+graphql-tag 2.11.0 - Npm
+--- Found at: ---
+/s/node_modules/graphql-tag/package.json
+
+--- Component: ---
+@types/unist 3.0.3 - Npm
+--- Found at: ---
+/s/node_modules/@types/unist/package.json
+
+--- Component: ---
+inherits 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/resolve-path/node_modules/inherits/package.json
+
+--- Component: ---
+lodash.get 4.4.2 - Npm
+--- Found at: ---
+/s/node_modules/lodash.get/package.json
+
+--- Component: ---
+ts-loader 9.5.2 - Npm
+--- Found at: ---
+/s/node_modules/ts-loader/package.json
+
+--- Component: ---
+stream-browserify 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/stream-browserify/package.json
+
+--- Component: ---
+globals 16.4.0 - Npm
+--- Found at: ---
+/s/node_modules/globals/package.json
+
+--- Component: ---
+vfile-message 4.0.2 - Npm
+--- Found at: ---
+/s/node_modules/vfile-message/package.json
+
+--- Component: ---
+isexe 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/isexe/package.json
+
+--- Component: ---
+functions-have-names 1.2.3 - Npm
+--- Found at: ---
+/s/node_modules/functions-have-names/package.json
+
+--- Component: ---
+safe-push-apply 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/safe-push-apply/package.json
+
+--- Component: ---
+optionator 0.9.4 - Npm
+--- Found at: ---
+/s/node_modules/optionator/package.json
+
+--- Component: ---
+flush-write-stream 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/flush-write-stream/package.json
+
+--- Component: ---
+is-negative-zero 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/is-negative-zero/package.json
+
+--- Component: ---
+enquirer 2.3.6 - Npm
+--- Found at: ---
+/s/node_modules/enquirer/package.json
+
+--- Component: ---
+negotiator 0.6.3 - Npm
+--- Found at: ---
+/s/node_modules/negotiator/package.json
+
+--- Component: ---
+wrappy 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/wrappy/package.json
+
+--- Component: ---
+@types/json-schema 7.0.15 - Npm
+--- Found at: ---
+/s/node_modules/@types/json-schema/package.json
+
+--- Component: ---
+@octokit/request-error 7.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/request-error/package.json
+
+--- Component: ---
+cross-spawn 7.0.6 - Npm
+--- Found at: ---
+/s/node_modules/cross-spawn/package.json
+
+--- Component: ---
+internal-slot 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/internal-slot/package.json
+
+--- Component: ---
+debug 4.4.3 - Npm
+--- Found at: ---
+/s/node_modules/eslint/node_modules/debug/package.json
+/s/node_modules/@eslint/config-array/node_modules/debug/package.json
+/s/node_modules/@eslint/eslintrc/node_modules/debug/package.json
+
+--- Component: ---
+value-or-function 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/value-or-function/package.json
+
+--- Component: ---
+nanoid 3.3.16 - Npm
+--- Found at: ---
+/s/node_modules/nanoid/package.json
+
+--- Component: ---
+chalk 5.4.1 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/chalk/package.json
+
+--- Component: ---
+fast-glob 3.3.3 - Npm
+--- Found at: ---
+/s/node_modules/fast-glob/package.json
+
+--- Component: ---
+@types/scheduler 0.16.1 - Npm
+--- Found at: ---
+/s/node_modules/@types/scheduler/package.json
+
+--- Component: ---
+workerpool 9.3.4 - Npm
+--- Found at: ---
+/s/node_modules/workerpool/package.json
+
+--- Component: ---
+micromark-util-types 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/micromark-util-types/package.json
+
+--- Component: ---
+@koa/router 13.1.1 - Npm
+--- Found at: ---
+/s/node_modules/@koa/router/package.json
+
+--- Component: ---
+@webassemblyjs/wast-printer 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/wast-printer/package.json
+
+--- Component: ---
+mocha 11.7.5 - Npm
+--- Found at: ---
+/s/node_modules/mocha/package.json
+
+--- Component: ---
+stream-shift 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/stream-shift/package.json
+
+--- Component: ---
+color-name 1.1.3 - Npm
+--- Found at: ---
+/s/node_modules/command-line-usage/node_modules/color-name/package.json
+/s/node_modules/pretty-format/node_modules/color-name/package.json
+
+--- Component: ---
+playwright-core 1.54.1 - Npm
+--- Found at: ---
+/s/node_modules/playwright-core/package.json
+
+--- Component: ---
+ansi-regex 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/mocha-junit-reporter/node_modules/ansi-regex/package.json
+
+--- Component: ---
+setprototypeof 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/setprototypeof/package.json
+
+--- Component: ---
+terser 5.46.1 - Npm
+--- Found at: ---
+/s/node_modules/terser/package.json
+
+--- Component: ---
+debug 3.2.7 - Npm
+--- Found at: ---
+/s/node_modules/mocha-multi-reporters/node_modules/debug/package.json
+/s/node_modules/eslint-plugin-import/node_modules/debug/package.json
+/s/node_modules/koa-static/node_modules/debug/package.json
+/s/node_modules/eslint-import-resolver-node/node_modules/debug/package.json
+/s/node_modules/eslint-module-utils/node_modules/debug/package.json
+
+--- Component: ---
+execa 4.1.0 - Npm
+--- Found at: ---
+/s/node_modules/execa/package.json
+
+--- Component: ---
+es-errors 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/es-errors/package.json
+
+--- Component: ---
+webidl-conversions 8.0.1 - Npm
+--- Found at: ---
+/s/node_modules/webidl-conversions/package.json
+
+--- Component: ---
+@bcoe/v8-coverage 0.2.3 - Npm
+--- Found at: ---
+/s/node_modules/@bcoe/v8-coverage/dist/lib/package.json
+/s/node_modules/@bcoe/v8-coverage/package.json
+
+--- Component: ---
+bare-stream 2.6.5 - Npm
+--- Found at: ---
+/s/node_modules/bare-stream/package.json
+
+--- Component: ---
+has-symbols 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/es-to-primitive/node_modules/has-symbols/package.json
+/s/node_modules/get-intrinsic/node_modules/has-symbols/package.json
+/s/node_modules/has-tostringtag/node_modules/has-symbols/package.json
+/s/node_modules/safe-array-concat/node_modules/has-symbols/package.json
+/s/node_modules/unbox-primitive/node_modules/has-symbols/package.json
+/s/node_modules/which-boxed-primitive/node_modules/has-symbols/package.json
+/s/node_modules/es-abstract/node_modules/has-symbols/package.json
+
+--- Component: ---
+path-key 3.1.1 - Npm
+--- Found at: ---
+/s/node_modules/path-key/package.json
+
+--- Component: ---
+process 0.11.10 - Npm
+--- Found at: ---
+/s/node_modules/process/package.json
+
+--- Component: ---
+statuses 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/koa/node_modules/http-errors/node_modules/statuses/package.json
+/s/node_modules/@koa/router/node_modules/statuses/package.json
+
+--- Component: ---
+browserify-cipher 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/browserify-cipher/package.json
+
+--- Component: ---
+micromark-util-character 2.1.1 - Npm
+--- Found at: ---
+/s/node_modules/micromark-util-character/package.json
+
+--- Component: ---
+@octokit/plugin-request-log 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/plugin-request-log/package.json
+
+--- Component: ---
+constants-browserify 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/constants-browserify/package.json
+
+--- Component: ---
+ignore 7.0.5 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/eslint-plugin/node_modules/ignore/package.json
+
+--- Component: ---
+find-up 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/find-up/package.json
+
+--- Component: ---
+vfile 6.0.3 - Npm
+--- Found at: ---
+/s/node_modules/vfile/package.json
+
+--- Component: ---
+has-proto 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/has-proto/package.json
+
+--- Component: ---
+xml 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/xml/package.json
+
+--- Component: ---
+jsonfile 6.1.0 - Npm
+--- Found at: ---
+/s/node_modules/jsonfile/package.json
+
+--- Component: ---
+sisteransi 1.0.5 - Npm
+--- Found at: ---
+/s/node_modules/sisteransi/package.json
+
+--- Component: ---
+string.prototype.trimend 1.0.9 - Npm
+--- Found at: ---
+/s/node_modules/string.prototype.trimend/package.json
+
+--- Component: ---
+charenc 0.0.2 - Npm
+--- Found at: ---
+/s/node_modules/charenc/package.json
+
+--- Component: ---
+json5 2.2.2 - Npm
+--- Found at: ---
+/s/node_modules/json5/package.json
+
+--- Component: ---
+stable-hash-x 0.2.0 - Npm
+--- Found at: ---
+/s/node_modules/stable-hash-x/package.json
+
+--- Component: ---
+mimic-function 5.0.1 - Npm
+--- Found at: ---
+/s/node_modules/mimic-function/package.json
+
+--- Component: ---
+eslint-plugin-rulesdir 0.2.2 - Npm
+--- Found at: ---
+/s/node_modules/eslint-plugin-rulesdir/package.json
+
+--- Component: ---
+convert-source-map 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/v8-to-istanbul/node_modules/convert-source-map/package.json
+
+--- Component: ---
+array-differ 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/array-differ/package.json
+
+--- Component: ---
+@shikijs/types 3.7.0 - Npm
+--- Found at: ---
+/s/node_modules/@shikijs/types/package.json
+
+--- Component: ---
+call-bound 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/call-bound/package.json
+
+--- Component: ---
+cross-fetch 3.1.5 - Npm
+--- Found at: ---
+/s/node_modules/cross-fetch/package.json
+
+--- Component: ---
+http-errors 1.6.3 - Npm
+--- Found at: ---
+/s/node_modules/resolve-path/node_modules/http-errors/package.json
+
+--- Component: ---
+commander 6.2.1 - Npm
+--- Found at: ---
+/s/node_modules/webpack-cli/node_modules/commander/package.json
+
+--- Component: ---
+builtin-status-codes 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/builtin-status-codes/package.json
+
+--- Component: ---
+undici-types 6.21.0 - Npm
+--- Found at: ---
+/s/node_modules/undici-types/package.json
+
+--- Component: ---
+terser-webpack-plugin 5.4.0 - Npm
+--- Found at: ---
+/s/node_modules/webpack/node_modules/terser-webpack-plugin/package.json
+
+--- Component: ---
+@octokit/auth-token 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/auth-token/package.json
+
+--- Component: ---
+@eslint-community/regexpp 4.12.1 - Npm
+--- Found at: ---
+/s/node_modules/@eslint-community/regexpp/package.json
+
+--- Component: ---
+content-disposition 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/content-disposition/package.json
+
+--- Component: ---
+command-line-usage 6.1.1 - Npm
+--- Found at: ---
+/s/node_modules/command-line-usage/package.json
+
+--- Component: ---
+@humanfs/core 0.19.1 - Npm
+--- Found at: ---
+/s/node_modules/@humanfs/core/package.json
+
+--- Component: ---
+peek-stream 1.1.3 - Npm
+--- Found at: ---
+/s/node_modules/peek-stream/package.json
+
+--- Component: ---
+fs-extra 10.1.0 - Npm
+--- Found at: ---
+/s/node_modules/fs-extra/package.json
+
+--- Component: ---
+pseudomap 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/pseudomap/package.json
+
+--- Component: ---
+available-typed-arrays 1.0.7 - Npm
+--- Found at: ---
+/s/node_modules/available-typed-arrays/package.json
+
+--- Component: ---
+@types/chai 4.2.15 - Npm
+--- Found at: ---
+/s/node_modules/@types/chai/package.json
+
+--- Component: ---
+append-buffer 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/append-buffer/package.json
+
+--- Component: ---
+@humanfs/node 0.16.7 - Npm
+--- Found at: ---
+/s/node_modules/@humanfs/node/package.json
+
+--- Component: ---
+entities 4.5.0 - Npm
+--- Found at: ---
+/s/node_modules/entities/package.json
+
+--- Component: ---
+@csstools/css-tokenizer 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@csstools/css-tokenizer/package.json
+
+--- Component: ---
+reusify 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/reusify/package.json
+
+--- Component: ---
+uc.micro 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/uc.micro/package.json
+
+--- Component: ---
+napi-postinstall 0.3.4 - Npm
+--- Found at: ---
+/s/node_modules/napi-postinstall/package.json
+
+--- Component: ---
+tldts 7.0.25 - Npm
+--- Found at: ---
+/s/node_modules/tldts/package.json
+
+--- Component: ---
+remove-bom-buffer 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/remove-bom-buffer/package.json
+
+--- Component: ---
+ts-invariant 0.4.4 - Npm
+--- Found at: ---
+/s/node_modules/ts-invariant/package.json
+
+--- Component: ---
+color-convert 1.9.3 - Npm
+--- Found at: ---
+/s/node_modules/command-line-usage/node_modules/color-convert/package.json
+/s/node_modules/pretty-format/node_modules/color-convert/package.json
+
+--- Component: ---
+glob-to-regexp 0.4.1 - Npm
+--- Found at: ---
+/s/node_modules/glob-to-regexp/package.json
+
+--- Component: ---
+resolve-from 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve-cwd/node_modules/resolve-from/package.json
+
+--- Component: ---
+which-typed-array 1.1.19 - Npm
+--- Found at: ---
+/s/node_modules/which-typed-array/package.json
+
+--- Component: ---
+@types/istanbul-reports 1.1.2 - Npm
+--- Found at: ---
+/s/node_modules/@types/istanbul-reports/package.json
+
+--- Component: ---
+@microsoft/dynamicproto-rollup 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/dynamicproto-js/tools/rollup/package.json
+
+--- Component: ---
+@sinonjs/formatio 5.0.1 - Npm
+--- Found at: ---
+/s/node_modules/@sinonjs/formatio/package.json
+
+--- Component: ---
+arr-diff 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/arr-diff/package.json
+
+--- Component: ---
+supports-color 7.2.0 - Npm
+--- Found at: ---
+/s/node_modules/supports-color/package.json
+
+--- Component: ---
+hmac-drbg 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/hmac-drbg/package.json
+
+--- Component: ---
+estraverse 5.2.0 - Npm
+--- Found at: ---
+/s/node_modules/estraverse/package.json
+
+--- Component: ---
+multimatch 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/multimatch/package.json
+
+--- Component: ---
+picomatch 4.0.4 - Npm
+--- Found at: ---
+/s/node_modules/eslint-import-resolver-typescript/node_modules/picomatch/package.json
+/s/node_modules/tinyglobby/node_modules/picomatch/package.json
+
+--- Component: ---
+ms 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/mocha-junit-reporter/node_modules/ms/package.json
+/s/node_modules/morgan/node_modules/ms/package.json
+
+--- Component: ---
+node-releases 2.0.27 - Npm
+--- Found at: ---
+/s/node_modules/node-releases/package.json
+
+--- Component: ---
+html-escaper 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/html-escaper/package.json
+
+--- Component: ---
+to-through 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/to-through/package.json
+
+--- Component: ---
+jsdom 28.1.0 - Npm
+--- Found at: ---
+/s/node_modules/jsdom/package.json
+
+--- Component: ---
+is-async-function 2.1.1 - Npm
+--- Found at: ---
+/s/node_modules/is-async-function/package.json
+
+--- Component: ---
+xtend 4.0.2 - Npm
+--- Found at: ---
+/s/node_modules/xtend/package.json
+
+--- Component: ---
+async-function 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/async-function/package.json
+
+--- Component: ---
+benchmark 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/fast-uri/benchmark/package.json
+
+--- Component: ---
+set-function-length 1.2.2 - Npm
+--- Found at: ---
+/s/node_modules/set-function-length/package.json
+
+--- Component: ---
+signal-exit 4.1.0 - Npm
+--- Found at: ---
+/s/node_modules/signal-exit/package.json
+
+--- Component: ---
+@octokit/openapi-types 25.1.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/openapi-types/package.json
+
+--- Component: ---
+data-view-buffer 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/data-view-buffer/package.json
+
+--- Component: ---
+fast-levenshtein 2.0.6 - Npm
+--- Found at: ---
+/s/node_modules/fast-levenshtein/package.json
+
+--- Component: ---
+md5.js 1.3.5 - Npm
+--- Found at: ---
+/s/node_modules/md5.js/package.json
+
+--- Component: ---
+fsevents 2.3.2 - Npm
+--- Found at: ---
+/s/node_modules/fsevents/package.json
+
+--- Component: ---
+@tsconfig/node14 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/@tsconfig/node14/package.json
+
+--- Component: ---
+markdown-it 14.2.0 - Npm
+--- Found at: ---
+/s/node_modules/markdown-it/package.json
+
+--- Component: ---
+remove-bom-stream 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/remove-bom-stream/package.json
+
+--- Component: ---
+process-nextick-args 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/process-nextick-args/package.json
+
+--- Component: ---
+clone-buffer 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/clone-buffer/package.json
+
+--- Component: ---
+@microsoft/1ds-post-js 4.4.1 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/1ds-post-js/package.json
+
+--- Component: ---
+@vscode/test-electron 2.5.2 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-electron/package.json
+
+--- Component: ---
+fork-ts-checker-webpack-plugin 9.1.0 - Npm
+--- Found at: ---
+/s/node_modules/fork-ts-checker-webpack-plugin/package.json
+
+--- Component: ---
+on-finished 2.4.1 - Npm
+--- Found at: ---
+/s/node_modules/on-finished/package.json
+
+--- Component: ---
+side-channel-weakmap 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/side-channel-weakmap/package.json
+
+--- Component: ---
+readdirp 3.6.0 - Npm
+--- Found at: ---
+/s/node_modules/readdirp/package.json
+
+--- Component: ---
+@types/istanbul-lib-report 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@types/istanbul-lib-report/package.json
+
+--- Component: ---
+diff 4.0.4 - Npm
+--- Found at: ---
+/s/node_modules/ts-node/node_modules/diff/package.json
+/s/node_modules/sinon/node_modules/diff/package.json
+
+--- Component: ---
+is-relative 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-relative/package.json
+
+--- Component: ---
+unique-stream 2.3.1 - Npm
+--- Found at: ---
+/s/node_modules/unique-stream/package.json
+
+--- Component: ---
+url-search-params-polyfill 8.1.1 - Npm
+--- Found at: ---
+/s/node_modules/url-search-params-polyfill/package.json
+
+--- Component: ---
+@webassemblyjs/helper-wasm-bytecode 1.13.2 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/helper-wasm-bytecode/package.json
+
+--- Component: ---
+queue-microtask 1.2.2 - Npm
+--- Found at: ---
+/s/node_modules/queue-microtask/package.json
+
+--- Component: ---
+@csstools/css-color-parser 4.0.2 - Npm
+--- Found at: ---
+/s/node_modules/@csstools/css-color-parser/package.json
+
+--- Component: ---
+gopd 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/gopd/package.json
+
+--- Component: ---
+restore-cursor 5.1.0 - Npm
+--- Found at: ---
+/s/node_modules/restore-cursor/package.json
+
+--- Component: ---
+cssstyle 6.2.0 - Npm
+--- Found at: ---
+/s/node_modules/cssstyle/package.json
+
+--- Component: ---
+envinfo 7.7.4 - Npm
+--- Found at: ---
+/s/node_modules/envinfo/package.json
+
+--- Component: ---
+md5 2.3.0 - Npm
+--- Found at: ---
+/s/node_modules/md5/package.json
+
+--- Component: ---
+@vscode/prompt-tsx 0.3.0-alpha.12 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/prompt-tsx/package.json
+
+--- Component: ---
+deep-is 0.1.3 - Npm
+--- Found at: ---
+/s/node_modules/deep-is/package.json
+
+--- Component: ---
+call-bind-apply-helpers 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/call-bind-apply-helpers/package.json
+
+--- Component: ---
+devlop 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/devlop/package.json
+
+--- Component: ---
+map-stream 0.0.7 - Npm
+--- Found at: ---
+/s/node_modules/map-stream/package.json
+
+--- Component: ---
+path-scurry 1.11.1 - Npm
+--- Found at: ---
+/s/node_modules/path-scurry/package.json
+
+--- Component: ---
+ee-first 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/ee-first/package.json
+
+--- Component: ---
+is-glob 4.0.3 - Npm
+--- Found at: ---
+/s/node_modules/is-glob/package.json
+
+--- Component: ---
+accepts 1.3.8 - Npm
+--- Found at: ---
+/s/node_modules/accepts/package.json
+
+--- Component: ---
+b4a 1.6.7 - Npm
+--- Found at: ---
+/s/node_modules/b4a/package.json
+
+--- Component: ---
+hash.js 1.1.7 - Npm
+--- Found at: ---
+/s/node_modules/hash.js/package.json
+
+--- Component: ---
+http-errors 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/koa/node_modules/http-errors/package.json
+/s/node_modules/@koa/router/node_modules/http-errors/package.json
+
+--- Component: ---
+through2-filter 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/through2-filter/package.json
+
+--- Component: ---
+bin 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/terser/bin/package.json
+
+--- Component: ---
+for-each 0.3.5 - Npm
+--- Found at: ---
+/s/node_modules/for-each/package.json
+
+--- Component: ---
+agent-base 7.1.4 - Npm
+--- Found at: ---
+/s/node_modules/agent-base/package.json
+
+--- Component: ---
+prop-types 15.7.2 - Npm
+--- Found at: ---
+/s/node_modules/prop-types/package.json
+
+--- Component: ---
+unist-util-visit-parents 6.0.1 - Npm
+--- Found at: ---
+/s/node_modules/unist-util-visit-parents/package.json
+
+--- Component: ---
+parse5 8.0.0 - Npm
+--- Found at: ---
+/s/node_modules/parse5/package.json
+
+--- Component: ---
+type-check 0.4.0 - Npm
+--- Found at: ---
+/s/node_modules/levn/node_modules/type-check/package.json
+/s/node_modules/optionator/node_modules/type-check/package.json
+
+--- Component: ---
+glob 7.2.3 - Npm
+--- Found at: ---
+/s/node_modules/glob-stream/node_modules/glob/package.json
+/s/node_modules/test-exclude/node_modules/glob/package.json
+
+--- Component: ---
+onetime 5.1.2 - Npm
+--- Found at: ---
+/s/node_modules/onetime/package.json
+
+--- Component: ---
+json-buffer 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/json-buffer/package.json
+
+--- Component: ---
+glob-parent 5.1.2 - Npm
+--- Found at: ---
+/s/node_modules/glob-parent/package.json
+
+--- Component: ---
+vinyl-sourcemap 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/vinyl-sourcemap/package.json
+
+--- Component: ---
+ajv 6.14.0 - Npm
+--- Found at: ---
+/s/node_modules/ajv/package.json
+
+--- Component: ---
+source-map-support 0.5.21 - Npm
+--- Found at: ---
+/s/node_modules/terser/node_modules/source-map-support/package.json
+
+--- Component: ---
+symbol-tree 3.2.4 - Npm
+--- Found at: ---
+/s/node_modules/symbol-tree/package.json
+
+--- Component: ---
+parse-asn1 5.1.9 - Npm
+--- Found at: ---
+/s/node_modules/parse-asn1/package.json
+
+--- Component: ---
+v8-compile-cache 2.3.0 - Npm
+--- Found at: ---
+/s/node_modules/v8-compile-cache/package.json
+
+--- Component: ---
+tough-cookie 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/tough-cookie/package.json
+
+--- Component: ---
+streamfilter 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/streamfilter/package.json
+
+--- Component: ---
+ordered-read-streams 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/ordered-read-streams/package.json
+
+--- Component: ---
+istanbul-reports 3.2.0 - Npm
+--- Found at: ---
+/s/node_modules/istanbul-reports/package.json
+
+--- Component: ---
+prelude-ls 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/optionator/node_modules/prelude-ls/package.json
+/s/node_modules/levn/node_modules/prelude-ls/package.json
+
+--- Component: ---
+@csstools/css-calc 3.1.1 - Npm
+--- Found at: ---
+/s/node_modules/@csstools/css-calc/package.json
+
+--- Component: ---
+@webassemblyjs/helper-numbers 1.13.2 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/helper-numbers/package.json
+
+--- Component: ---
+@eslint/js 9.36.0 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/js/package.json
+
+--- Component: ---
+eslint-visitor-keys 4.2.1 - Npm
+--- Found at: ---
+/s/node_modules/eslint-visitor-keys/package.json
+
+--- Component: ---
+des.js 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/des.js/package.json
+
+--- Component: ---
+schema-utils 4.3.3 - Npm
+--- Found at: ---
+/s/node_modules/webpack/node_modules/schema-utils/package.json
+/s/node_modules/terser-webpack-plugin/node_modules/schema-utils/package.json
+
+--- Component: ---
+universalify 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/universalify/package.json
+
+--- Component: ---
+decamelize 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/decamelize/package.json
+
+--- Component: ---
+lazystream 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/lazystream/package.json
+
+--- Component: ---
+side-channel-map 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/side-channel-map/package.json
+
+--- Component: ---
+hash-base 3.1.2 - Npm
+--- Found at: ---
+/s/node_modules/hash-base/package.json
+
+--- Component: ---
+string_decoder 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/readable-stream/node_modules/string_decoder/package.json
+
+--- Component: ---
+watchpack 2.5.1 - Npm
+--- Found at: ---
+/s/node_modules/watchpack/package.json
+
+--- Component: ---
+tsscmp 1.0.6 - Npm
+--- Found at: ---
+/s/node_modules/tsscmp/package.json
+
+--- Component: ---
+asn1.js 4.10.1 - Npm
+--- Found at: ---
+/s/node_modules/asn1.js/package.json
+
+--- Component: ---
+@typescript-eslint/type-utils 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/type-utils/package.json
+
+--- Component: ---
+util 0.12.4 - Npm
+--- Found at: ---
+/s/node_modules/util/package.json
+
+--- Component: ---
+minimatch 3.1.5 - Npm
+--- Found at: ---
+/s/node_modules/minimatch/package.json
+
+--- Component: ---
+remove-trailing-separator 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/remove-trailing-separator/package.json
+
+--- Component: ---
+argparse 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/argparse/package.json
+
+--- Component: ---
+@octokit/rest 22.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/rest/package.json
+
+--- Component: ---
+@my-scope/package-b 0.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve/test/resolver/multirepo/packages/package-b/package.json
+
+--- Component: ---
+vscode-pull-request-github 0.162.0 - Npm
+--- Found at: ---
+/s/package.json
+
+--- Component: ---
+path-browserify 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/path-browserify/package.json
+
+--- Component: ---
+arr-union 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/arr-union/package.json
+
+--- Component: ---
+@shikijs/vscode-textmate 10.0.2 - Npm
+--- Found at: ---
+/s/node_modules/@shikijs/vscode-textmate/package.json
+
+--- Component: ---
+dunder-proto 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/dunder-proto/package.json
+
+--- Component: ---
+icss-utils 5.1.0 - Npm
+--- Found at: ---
+/s/node_modules/icss-utils/package.json
+
+--- Component: ---
+y18n 5.0.8 - Npm
+--- Found at: ---
+/s/node_modules/y18n/package.json
+
+--- Component: ---
+statuses 1.5.0 - Npm
+--- Found at: ---
+/s/node_modules/statuses/package.json
+
+--- Component: ---
+get-caller-file 2.0.5 - Npm
+--- Found at: ---
+/s/node_modules/get-caller-file/package.json
+
+--- Component: ---
+locate-path 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/pkg-dir/node_modules/locate-path/package.json
+
+--- Component: ---
+cosmiconfig 8.3.6 - Npm
+--- Found at: ---
+/s/node_modules/cosmiconfig/package.json
+
+--- Component: ---
+path-parse 1.0.7 - Npm
+--- Found at: ---
+/s/node_modules/path-parse/package.json
+
+--- Component: ---
+neo-async 2.6.2 - Npm
+--- Found at: ---
+/s/node_modules/neo-async/package.json
+
+--- Component: ---
+vsls 0.3.1291 - Npm
+--- Found at: ---
+/s/node_modules/vsls/package.json
+
+--- Component: ---
+debug 2.6.9 - Npm
+--- Found at: ---
+/s/node_modules/morgan/node_modules/debug/package.json
+/s/node_modules/mocha-junit-reporter/node_modules/debug/package.json
+
+--- Component: ---
+browserify-aes 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/browserify-aes/package.json
+
+--- Component: ---
+randombytes 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/randombytes/package.json
+
+--- Component: ---
+human-signals 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/human-signals/package.json
+
+--- Component: ---
+apollo-link-http-common 0.2.16 - Npm
+--- Found at: ---
+/s/node_modules/apollo-link-http-common/package.json
+
+--- Component: ---
+@octokit/plugin-paginate-rest 13.1.1 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/plugin-paginate-rest/package.json
+
+--- Component: ---
+mime-db 1.52.0 - Npm
+--- Found at: ---
+/s/node_modules/mime-db/package.json
+
+--- Component: ---
+which-builtin-type 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/which-builtin-type/package.json
+
+--- Component: ---
+eslint-visitor-keys 3.4.3 - Npm
+--- Found at: ---
+/s/node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys/package.json
+
+--- Component: ---
+@types/temp 0.8.34 - Npm
+--- Found at: ---
+/s/node_modules/@types/temp/package.json
+
+--- Component: ---
+@webassemblyjs/helper-buffer 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/helper-buffer/package.json
+
+--- Component: ---
+graphemer 1.4.0 - Npm
+--- Found at: ---
+/s/node_modules/graphemer/package.json
+
+--- Component: ---
+minimist 1.2.8 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/dts/node_modules/minimist/package.json
+/s/node_modules/@vscode/test-web/node_modules/minimist/package.json
+
+--- Component: ---
+@vscode/dts 0.4.1 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/dts/package.json
+
+--- Component: ---
+tinyglobby 0.2.14 - Npm
+--- Found at: ---
+/s/node_modules/tinyglobby/package.json
+
+--- Component: ---
+replace-ext 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/replace-ext/package.json
+
+--- Component: ---
+path-type 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/path-type/package.json
+
+--- Component: ---
+@joaomoreno/unique-names-generator 5.2.0 - Npm
+--- Found at: ---
+/s/node_modules/@joaomoreno/unique-names-generator/package.json
+
+--- Component: ---
+postcss-modules-values 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/postcss-modules-values/package.json
+
+--- Component: ---
+esbuild-loader 4.5.0 - Npm
+--- Found at: ---
+/s/node_modules/esbuild-loader/package.json
+
+--- Component: ---
+concat-map 0.0.1 - Npm
+--- Found at: ---
+/s/node_modules/concat-map/package.json
+
+--- Component: ---
+array.prototype.findlastindex 1.2.6 - Npm
+--- Found at: ---
+/s/node_modules/array.prototype.findlastindex/package.json
+
+--- Component: ---
+once 1.4.0 - Npm
+--- Found at: ---
+/s/node_modules/once/package.json
+
+--- Component: ---
+object-inspect 1.13.4 - Npm
+--- Found at: ---
+/s/node_modules/object-inspect/package.json
+
+--- Component: ---
+event-stream 4.0.1 - Npm
+--- Found at: ---
+/s/node_modules/event-stream/package.json
+
+--- Component: ---
+editorconfig 0.15.3 - Npm
+--- Found at: ---
+/s/node_modules/editorconfig/package.json
+
+--- Component: ---
+is-unicode-supported 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/is-unicode-supported/package.json
+
+--- Component: ---
+chokidar 3.6.0 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-cli/node_modules/chokidar/package.json
+
+--- Component: ---
+is-core-module 2.16.1 - Npm
+--- Found at: ---
+/s/node_modules/is-core-module/package.json
+
+--- Component: ---
+is-fullwidth-code-point 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-fullwidth-code-point/package.json
+
+--- Component: ---
+arrify 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/arrify/package.json
+
+--- Component: ---
+@jridgewell/trace-mapping 0.3.31 - Npm
+--- Found at: ---
+/s/node_modules/v8-to-istanbul/node_modules/@jridgewell/trace-mapping/package.json
+
+--- Component: ---
+uri-js 4.4.1 - Npm
+--- Found at: ---
+/s/node_modules/uri-js/package.json
+
+--- Component: ---
+array.prototype.flat 1.3.3 - Npm
+--- Found at: ---
+/s/node_modules/array.prototype.flat/package.json
+
+--- Component: ---
+xml-name-validator 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/xml-name-validator/package.json
+
+--- Component: ---
+end-of-stream 1.4.5 - Npm
+--- Found at: ---
+/s/node_modules/duplexify/node_modules/end-of-stream/package.json
+
+--- Component: ---
+micromark-util-symbol 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/micromark-util-symbol/package.json
+
+--- Component: ---
+@webassemblyjs/ieee754 1.13.2 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/ieee754/package.json
+
+--- Component: ---
+@eslint/plugin-kit 0.3.5 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/plugin-kit/package.json
+
+--- Component: ---
+ssh-config 4.1.1 - Npm
+--- Found at: ---
+/s/node_modules/ssh-config/package.json
+
+--- Component: ---
+xmlchars 2.2.0 - Npm
+--- Found at: ---
+/s/node_modules/xmlchars/package.json
+
+--- Component: ---
+space-separated-tokens 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/space-separated-tokens/package.json
+
+--- Component: ---
+data-view-byte-length 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/data-view-byte-length/package.json
+
+--- Component: ---
+emoji-regex 10.4.0 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/emoji-regex/package.json
+
+--- Component: ---
+marked 4.0.10 - Npm
+--- Found at: ---
+/s/node_modules/marked/package.json
+
+--- Component: ---
+eastasianwidth 0.2.0 - Npm
+--- Found at: ---
+/s/node_modules/eastasianwidth/package.json
+
+--- Component: ---
+is-map 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/is-map/package.json
+
+--- Component: ---
+import-fresh 3.3.0 - Npm
+--- Found at: ---
+/s/node_modules/import-fresh/package.json
+
+--- Component: ---
+undici 7.29.0 - Npm
+--- Found at: ---
+/s/node_modules/undici/package.json
+
+--- Component: ---
+reduce-flatten 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/reduce-flatten/package.json
+
+--- Component: ---
+through2 2.0.5 - Npm
+--- Found at: ---
+/s/node_modules/through2/package.json
+
+--- Component: ---
+yallist 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/yallist/package.json
+
+--- Component: ---
+typical 5.2.0 - Npm
+--- Found at: ---
+/s/node_modules/typical/package.json
+
+--- Component: ---
+baseline-browser-mapping 2.9.19 - Npm
+--- Found at: ---
+/s/node_modules/baseline-browser-mapping/package.json
+
+--- Component: ---
+is-unicode-supported 0.1.0 - Npm
+--- Found at: ---
+/s/node_modules/is-unicode-supported/package.json
+
+--- Component: ---
+es-set-tostringtag 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/es-set-tostringtag/package.json
+
+--- Component: ---
+@vscode/codicons 0.0.36 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/codicons/package.json
+
+--- Component: ---
+interpret 2.2.0 - Npm
+--- Found at: ---
+/s/node_modules/interpret/package.json
+
+--- Component: ---
+@eslint-community/eslint-utils 4.9.0 - Npm
+--- Found at: ---
+/s/node_modules/@eslint-community/eslint-utils/package.json
+
+--- Component: ---
+from 0.1.7 - Npm
+--- Found at: ---
+/s/node_modules/from/package.json
+
+--- Component: ---
+strip-json-comments 3.1.1 - Npm
+--- Found at: ---
+/s/node_modules/strip-json-comments/package.json
+
+--- Component: ---
+linkify-it 5.0.2 - Npm
+--- Found at: ---
+/s/node_modules/linkify-it/package.json
+
+--- Component: ---
+@webassemblyjs/wasm-parser 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/wasm-parser/package.json
+
+--- Component: ---
+source-map 0.7.4 - Npm
+--- Found at: ---
+/s/node_modules/ts-loader/node_modules/source-map/package.json
+
+--- Component: ---
+minimatch 9.0.9 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-cli/node_modules/minimatch/package.json
+/s/node_modules/mocha/node_modules/minimatch/package.json
+/s/node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch/package.json
+
+--- Component: ---
+@jridgewell/sourcemap-codec 1.5.5 - Npm
+--- Found at: ---
+/s/node_modules/@jridgewell/sourcemap-codec/package.json
+
+--- Component: ---
+ignore 5.2.4 - Npm
+--- Found at: ---
+/s/node_modules/ignore/package.json
+
+--- Component: ---
+possible-typed-array-names 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/possible-typed-array-names/package.json
+
+--- Component: ---
+rimraf 2.6.3 - Npm
+--- Found at: ---
+/s/node_modules/rimraf/package.json
+
+--- Component: ---
+cipher-base 1.0.6 - Npm
+--- Found at: ---
+/s/node_modules/cipher-base/package.json
+
+--- Component: ---
+ajv-keywords 3.5.2 - Npm
+--- Found at: ---
+/s/node_modules/ajv-keywords/package.json
+
+--- Component: ---
+ms 2.1.3 - Npm
+--- Found at: ---
+/s/node_modules/ms/package.json
+
+--- Component: ---
+browserify-des 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/browserify-des/package.json
+
+--- Component: ---
+bare-path 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/bare-path/package.json
+
+--- Component: ---
+enhanced-resolve 5.19.0 - Npm
+--- Found at: ---
+/s/node_modules/enhanced-resolve/package.json
+
+--- Component: ---
+mylib 0.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve/test/resolver/nested_symlinks/mylib/package.json
+
+--- Component: ---
+evp_bytestokey 1.0.3 - Npm
+--- Found at: ---
+/s/node_modules/evp_bytestokey/package.json
+
+--- Component: ---
+util-deprecate 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/util-deprecate/package.json
+
+--- Component: ---
+estraverse 4.3.0 - Npm
+--- Found at: ---
+/s/node_modules/eslint-scope/node_modules/estraverse/package.json
+
+--- Component: ---
+package-json-from-dist 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/package-json-from-dist/package.json
+
+--- Component: ---
+object-is 1.1.5 - Npm
+--- Found at: ---
+/s/node_modules/object-is/package.json
+
+--- Component: ---
+assign-symbols 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/assign-symbols/package.json
+
+--- Component: ---
+strip-ansi 7.1.2 - Npm
+--- Found at: ---
+/s/node_modules/@isaacs/cliui/node_modules/strip-ansi/package.json
+
+--- Component: ---
+side-channel 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/side-channel/package.json
+
+--- Component: ---
+@types/minimatch 3.0.3 - Npm
+--- Found at: ---
+/s/node_modules/@types/minimatch/package.json
+
+--- Component: ---
+@typescript-eslint/scope-manager 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/scope-manager/package.json
+
+--- Component: ---
+stringify-entities 4.0.4 - Npm
+--- Found at: ---
+/s/node_modules/stringify-entities/package.json
+
+--- Component: ---
+memfs 3.6.0 - Npm
+--- Found at: ---
+/s/node_modules/memfs/package.json
+
+--- Component: ---
+sha.js 2.4.12 - Npm
+--- Found at: ---
+/s/node_modules/sha.js/package.json
+
+--- Component: ---
+before-after-hook 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/before-after-hook/package.json
+
+--- Component: ---
+onetime 7.0.0 - Npm
+--- Found at: ---
+/s/node_modules/restore-cursor/node_modules/onetime/package.json
+
+--- Component: ---
+through 2.3.8 - Npm
+--- Found at: ---
+/s/node_modules/through/package.json
+
+--- Component: ---
+which 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/which/package.json
+
+--- Component: ---
+tslib 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/tslib/package.json
+
+--- Component: ---
+@sheerun/mutationobserver-shim 0.3.3 - Npm
+--- Found at: ---
+/s/node_modules/@sheerun/mutationobserver-shim/package.json
+
+--- Component: ---
+pako 0.2.9 - Npm
+--- Found at: ---
+/s/node_modules/browserify-zlib/node_modules/pako/package.json
+
+--- Component: ---
+which-collection 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/which-collection/package.json
+
+--- Component: ---
+json-schema-traverse 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/terser-webpack-plugin/node_modules/json-schema-traverse/package.json
+/s/node_modules/ajv-formats/node_modules/json-schema-traverse/package.json
+/s/node_modules/webpack/node_modules/json-schema-traverse/package.json
+
+--- Component: ---
+normalize-path 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/normalize-path/package.json
+
+--- Component: ---
+comma-separated-tokens 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/comma-separated-tokens/package.json
+
+--- Component: ---
+eslint-plugin-import 2.31.0 - Npm
+--- Found at: ---
+/s/node_modules/eslint-plugin-import/package.json
+
+--- Component: ---
+@types/node 22.18.6 - Npm
+--- Found at: ---
+/s/node_modules/@types/node/package.json
+
+--- Component: ---
+is-arguments 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/is-arguments/package.json
+
+--- Component: ---
+wrap-ansi 7.0.0 - Npm
+--- Found at: ---
+/s/node_modules/wrap-ansi-cjs/package.json
+/s/node_modules/wrap-ansi/package.json
+
+--- Component: ---
+@nevware21/ts-async 0.6.1 - Npm
+--- Found at: ---
+/s/node_modules/@nevware21/ts-async/package.json
+
+--- Component: ---
+is-number 7.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-number/package.json
+
+--- Component: ---
+mkdirp 0.5.5 - Npm
+--- Found at: ---
+/s/node_modules/mocha-junit-reporter/node_modules/mkdirp/package.json
+/s/node_modules/temp/node_modules/mkdirp/package.json
+
+--- Component: ---
+apollo-cache-inmemory 1.6.6 - Npm
+--- Found at: ---
+/s/node_modules/apollo-cache-inmemory/package.json
+
+--- Component: ---
+@webpack-cli/serve 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/@webpack-cli/serve/package.json
+
+--- Component: ---
+@types/sinon 7.0.11 - Npm
+--- Found at: ---
+/s/node_modules/@types/sinon/package.json
+
+--- Component: ---
+rechoir 0.7.0 - Npm
+--- Found at: ---
+/s/node_modules/rechoir/package.json
+
+--- Component: ---
+escalade 3.2.0 - Npm
+--- Found at: ---
+/s/node_modules/escalade/package.json
+
+--- Component: ---
+fast-content-type-parse 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/fast-content-type-parse/package.json
+
+--- Component: ---
+plugin-error 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/plugin-error/package.json
+
+--- Component: ---
+is-glob 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/glob-stream/node_modules/is-glob/package.json
+
+--- Component: ---
+bare-fs 4.1.6 - Npm
+--- Found at: ---
+/s/node_modules/bare-fs/package.json
+
+--- Component: ---
+esrecurse 4.3.0 - Npm
+--- Found at: ---
+/s/node_modules/esrecurse/package.json
+
+--- Component: ---
+@types/lru-cache 5.1.0 - Npm
+--- Found at: ---
+/s/node_modules/@types/lru-cache/package.json
+
+--- Component: ---
+cookies 0.9.1 - Npm
+--- Found at: ---
+/s/node_modules/cookies/package.json
+
+--- Component: ---
+buffer 6.0.3 - Npm
+--- Found at: ---
+/s/node_modules/buffer/package.json
+
+--- Component: ---
+callsites 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/callsites/package.json
+
+--- Component: ---
+keygrip 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/keygrip/package.json
+
+--- Component: ---
+ts-api-utils 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/ts-api-utils/package.json
+
+--- Component: ---
+ansi-styles 4.3.0 - Npm
+--- Found at: ---
+/s/node_modules/ansi-styles/package.json
+
+--- Component: ---
+postcss-modules-local-by-default 4.2.0 - Npm
+--- Found at: ---
+/s/node_modules/postcss-modules-local-by-default/package.json
+
+--- Component: ---
+crypt 0.0.2 - Npm
+--- Found at: ---
+/s/node_modules/crypt/package.json
+
+--- Component: ---
+@shikijs/core 3.7.0 - Npm
+--- Found at: ---
+/s/node_modules/@shikijs/core/package.json
+
+--- Component: ---
+ansi-colors 4.1.1 - Npm
+--- Found at: ---
+/s/node_modules/ansi-colors/package.json
+
+--- Component: ---
+object-keys 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/object-keys/package.json
+
+--- Component: ---
+dist 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/terser/dist/package.json
+
+--- Component: ---
+react-is 16.13.1 - Npm
+--- Found at: ---
+/s/node_modules/react-is/package.json
+
+--- Component: ---
+is-weakmap 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/is-weakmap/package.json
+
+--- Component: ---
+trim-lines 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/trim-lines/package.json
+
+--- Component: ---
+extend 3.0.2 - Npm
+--- Found at: ---
+/s/node_modules/extend/package.json
+
+--- Component: ---
+apollo-utilities 1.3.4 - Npm
+--- Found at: ---
+/s/node_modules/apollo-utilities/package.json
+
+--- Component: ---
+is-potential-custom-element-name 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/is-potential-custom-element-name/package.json
+
+--- Component: ---
+lodash.merge 4.6.2 - Npm
+--- Found at: ---
+/s/node_modules/lodash.merge/package.json
+
+--- Component: ---
+acorn-jsx 5.3.2 - Npm
+--- Found at: ---
+/s/node_modules/acorn-jsx/package.json
+
+--- Component: ---
+@csstools/css-syntax-patches-for-csstree 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/@csstools/css-syntax-patches-for-csstree/package.json
+
+--- Component: ---
+@wry/context 0.4.4 - Npm
+--- Found at: ---
+/s/node_modules/@wry/context/package.json
+
+--- Component: ---
+browser-stdout 1.3.1 - Npm
+--- Found at: ---
+/s/node_modules/browser-stdout/package.json
+
+--- Component: ---
+yocto-queue 0.1.0 - Npm
+--- Found at: ---
+/s/node_modules/yocto-queue/package.json
+
+--- Component: ---
+minimalistic-crypto-utils 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/minimalistic-crypto-utils/package.json
+
+--- Component: ---
+chalk 2.4.2 - Npm
+--- Found at: ---
+/s/node_modules/command-line-usage/node_modules/chalk/package.json
+
+--- Component: ---
+es-abstract 1.24.0 - Npm
+--- Found at: ---
+/s/node_modules/es-abstract/package.json
+
+--- Component: ---
+@octokit/graphql 9.0.1 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/graphql/package.json
+
+--- Component: ---
+http-errors 1.8.1 - Npm
+--- Found at: ---
+/s/node_modules/http-errors/package.json
+
+--- Component: ---
+semver 7.7.2 - Npm
+--- Found at: ---
+/s/node_modules/semver/package.json
+
+--- Component: ---
+jest-worker 27.5.1 - Npm
+--- Found at: ---
+/s/node_modules/jest-worker/package.json
+
+--- Component: ---
+bare-os 3.6.1 - Npm
+--- Found at: ---
+/s/node_modules/bare-os/package.json
+
+--- Component: ---
+mocha-multi-reporters 1.1.7 - Npm
+--- Found at: ---
+/s/node_modules/mocha-multi-reporters/package.json
+
+--- Component: ---
+p-locate 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/p-locate/package.json
+
+--- Component: ---
+unc-path-regex 0.1.2 - Npm
+--- Found at: ---
+/s/node_modules/unc-path-regex/package.json
+
+--- Component: ---
+elliptic 6.6.1 - Npm
+--- Found at: ---
+/s/node_modules/elliptic/package.json
+
+--- Component: ---
+terser-webpack-plugin 5.3.17 - Npm
+--- Found at: ---
+/s/node_modules/terser-webpack-plugin/package.json
+
+--- Component: ---
+emojis-list 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/emojis-list/package.json
+
+--- Component: ---
+@csstools/css-parser-algorithms 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@csstools/css-parser-algorithms/package.json
+
+--- Component: ---
+@webassemblyjs/wasm-edit 1.14.1 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/wasm-edit/package.json
+
+--- Component: ---
+is-date-object 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/is-date-object/package.json
+
+--- Component: ---
+@typescript-eslint/parser 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/parser/package.json
+
+--- Component: ---
+strip-ansi 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/mocha-junit-reporter/node_modules/strip-ansi/package.json
+
+--- Component: ---
+math-intrinsics 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/math-intrinsics/package.json
+
+--- Component: ---
+koa-compose 4.1.0 - Npm
+--- Found at: ---
+/s/node_modules/koa-compose/package.json
+
+--- Component: ---
+playwright-core 1.56.1 - Npm
+--- Found at: ---
+/s/node_modules/playwright/node_modules/playwright-core/package.json
+
+--- Component: ---
+acorn-walk 8.3.4 - Npm
+--- Found at: ---
+/s/node_modules/acorn-walk/package.json
+
+--- Component: ---
+typescript-formatter 7.2.2 - Npm
+--- Found at: ---
+/s/node_modules/typescript-formatter/package.json
+
+--- Component: ---
+side-channel-list 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/side-channel-list/package.json
+
+--- Component: ---
+object.fromentries 2.0.8 - Npm
+--- Found at: ---
+/s/node_modules/object.fromentries/package.json
+
+--- Component: ---
+is-gzip 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-gzip/package.json
+
+--- Component: ---
+v8-to-istanbul 9.3.0 - Npm
+--- Found at: ---
+/s/node_modules/v8-to-istanbul/package.json
+
+--- Component: ---
+data-view-byte-offset 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/data-view-byte-offset/package.json
+
+--- Component: ---
+ajv-formats 2.1.1 - Npm
+--- Found at: ---
+/s/node_modules/ajv-formats/package.json
+
+--- Component: ---
+has-symbols 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/has-symbols/package.json
+
+--- Component: ---
+loader-utils 2.0.4 - Npm
+--- Found at: ---
+/s/node_modules/esbuild-loader/node_modules/loader-utils/package.json
+
+--- Component: ---
+fast-json-stable-stringify 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/fast-json-stable-stringify/package.json
+
+--- Component: ---
+postcss-modules-scope 3.2.1 - Npm
+--- Found at: ---
+/s/node_modules/postcss-modules-scope/package.json
+
+--- Component: ---
+pkg-dir 4.2.0 - Npm
+--- Found at: ---
+/s/node_modules/pkg-dir/package.json
+
+--- Component: ---
+create-ecdh 4.0.4 - Npm
+--- Found at: ---
+/s/node_modules/create-ecdh/package.json
+
+--- Component: ---
+type-is 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/type-is/package.json
+
+--- Component: ---
+merge-stream 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/merge-stream/package.json
+
+--- Component: ---
+@typescript-eslint/eslint-plugin 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/eslint-plugin/package.json
+
+--- Component: ---
+mdast-util-to-hast 13.2.1 - Npm
+--- Found at: ---
+/s/node_modules/mdast-util-to-hast/package.json
+
+--- Component: ---
+saxes 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/saxes/package.json
+
+--- Component: ---
+merge2 1.4.1 - Npm
+--- Found at: ---
+/s/node_modules/merge2/package.json
+
+--- Component: ---
+streamx 2.22.1 - Npm
+--- Found at: ---
+/s/node_modules/streamx/package.json
+
+--- Component: ---
+graphql 15.5.0 - Npm
+--- Found at: ---
+/s/node_modules/graphql/package.json
+
+--- Component: ---
+eslint-import-resolver-typescript 4.4.4 - Npm
+--- Found at: ---
+/s/node_modules/eslint-import-resolver-typescript/package.json
+
+--- Component: ---
+@babel/helper-validator-identifier 7.27.1 - Npm
+--- Found at: ---
+/s/node_modules/@babel/helper-validator-identifier/package.json
+
+--- Component: ---
+mdurl 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/mdurl/package.json
+
+--- Component: ---
+kleur 3.0.3 - Npm
+--- Found at: ---
+/s/node_modules/kleur/package.json
+
+--- Component: ---
+import-fresh 3.3.1 - Npm
+--- Found at: ---
+/s/node_modules/cosmiconfig/node_modules/import-fresh/package.json
+
+--- Component: ---
+text-decoder 1.2.3 - Npm
+--- Found at: ---
+/s/node_modules/text-decoder/package.json
+
+--- Component: ---
+@microsoft/applicationinsights-core-js 3.4.1 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/applicationinsights-core-js/package.json
+
+--- Component: ---
+fs-monkey 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/fs-monkey/package.json
+
+--- Component: ---
+scheduler 0.19.1 - Npm
+--- Found at: ---
+/s/node_modules/scheduler/package.json
+
+--- Component: ---
+entities 6.0.1 - Npm
+--- Found at: ---
+/s/node_modules/parse5/node_modules/entities/package.json
+
+--- Component: ---
+type-detect 4.0.8 - Npm
+--- Found at: ---
+/s/node_modules/type-detect/package.json
+
+--- Component: ---
+eslint-scope 8.4.0 - Npm
+--- Found at: ---
+/s/node_modules/eslint/node_modules/eslint-scope/package.json
+
+--- Component: ---
+mime-types 2.1.35 - Npm
+--- Found at: ---
+/s/node_modules/mime-types/package.json
+
+--- Component: ---
+deep-equal 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/deep-equal/package.json
+
+--- Component: ---
+get-symbol-description 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/get-symbol-description/package.json
+
+--- Component: ---
+tas-client 0.2.33 - Npm
+--- Found at: ---
+/s/node_modules/tas-client/package.json
+
+--- Component: ---
+bare-events 2.6.0 - Npm
+--- Found at: ---
+/s/node_modules/bare-events/package.json
+
+--- Component: ---
+apollo-client 2.6.10 - Npm
+--- Found at: ---
+/s/node_modules/apollo-client/package.json
+
+--- Component: ---
+array.prototype.flatmap 1.3.3 - Npm
+--- Found at: ---
+/s/node_modules/array.prototype.flatmap/package.json
+
+--- Component: ---
+@types/prop-types 15.7.3 - Npm
+--- Found at: ---
+/s/node_modules/@types/prop-types/package.json
+
+--- Component: ---
+loose-envify 1.4.0 - Npm
+--- Found at: ---
+/s/node_modules/loose-envify/package.json
+
+--- Component: ---
+ieee754 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/ieee754/package.json
+
+--- Component: ---
+@csstools/color-helpers 6.0.2 - Npm
+--- Found at: ---
+/s/node_modules/@csstools/color-helpers/package.json
+
+--- Component: ---
+@acemir/cssom 0.9.31 - Npm
+--- Found at: ---
+/s/node_modules/@acemir/cssom/package.json
+
+--- Component: ---
+@isaacs/cliui 8.0.2 - Npm
+--- Found at: ---
+/s/node_modules/@isaacs/cliui/package.json
+
+--- Component: ---
+vinyl-fs 3.0.3 - Npm
+--- Found at: ---
+/s/node_modules/vinyl-fs/package.json
+
+--- Component: ---
+@unrs/resolver-binding-darwin-x64 1.11.1 - Npm
+--- Found at: ---
+/s/node_modules/@unrs/resolver-binding-darwin-x64/package.json
+
+--- Component: ---
+eslint 9.36.0 - Npm
+--- Found at: ---
+/s/node_modules/eslint/package.json
+
+--- Component: ---
+make-error 1.3.6 - Npm
+--- Found at: ---
+/s/node_modules/make-error/package.json
+
+--- Component: ---
+@octokit/types 14.1.0 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/types/package.json
+
+--- Component: ---
+is-array-buffer 3.0.5 - Npm
+--- Found at: ---
+/s/node_modules/is-array-buffer/package.json
+
+--- Component: ---
+punycode.js 2.3.1 - Npm
+--- Found at: ---
+/s/node_modules/punycode.js/package.json
+
+--- Component: ---
+dequal 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/dequal/package.json
+
+--- Component: ---
+glob-parent 6.0.2 - Npm
+--- Found at: ---
+/s/node_modules/eslint/node_modules/glob-parent/package.json
+
+--- Component: ---
+resolve-options 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve-options/package.json
+
+--- Component: ---
+string.prototype.trimstart 1.0.8 - Npm
+--- Found at: ---
+/s/node_modules/string.prototype.trimstart/package.json
+
+--- Component: ---
+source-map-js 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/source-map-js/package.json
+
+--- Component: ---
+@vscode/extension-telemetry 1.5.2 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/extension-telemetry/package.json
+
+--- Component: ---
+setimmediate 1.0.5 - Npm
+--- Found at: ---
+/s/node_modules/setimmediate/package.json
+
+--- Component: ---
+strip-ansi 7.1.0 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/strip-ansi/package.json
+
+--- Component: ---
+pako 1.0.11 - Npm
+--- Found at: ---
+/s/node_modules/pako/package.json
+
+--- Component: ---
+jsonc-parser 3.3.1 - Npm
+--- Found at: ---
+/s/node_modules/jsonc-parser/package.json
+
+--- Component: ---
+path-to-regexp 6.3.0 - Npm
+--- Found at: ---
+/s/node_modules/@koa/router/node_modules/path-to-regexp/package.json
+
+--- Component: ---
+chalk 4.1.2 - Npm
+--- Found at: ---
+/s/node_modules/chalk/package.json
+
+--- Component: ---
+array-back 4.0.1 - Npm
+--- Found at: ---
+/s/node_modules/array-back/package.json
+
+--- Component: ---
+is-bun-module 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-bun-module/package.json
+
+--- Component: ---
+w3c-xmlserializer 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/w3c-xmlserializer/package.json
+
+--- Component: ---
+has-tostringtag 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/has-tostringtag/package.json
+
+--- Component: ---
+esbuild 0.28.1 - Npm
+--- Found at: ---
+/s/node_modules/esbuild/package.json
+
+--- Component: ---
+@sinonjs/commons 1.8.2 - Npm
+--- Found at: ---
+/s/node_modules/@sinonjs/commons/package.json
+
+--- Component: ---
+hast-util-to-html 9.0.5 - Npm
+--- Found at: ---
+/s/node_modules/hast-util-to-html/package.json
+
+--- Component: ---
+just-extend 4.1.1 - Npm
+--- Found at: ---
+/s/node_modules/just-extend/package.json
+
+--- Component: ---
+source-map 0.6.1 - Npm
+--- Found at: ---
+/s/node_modules/source-map/package.json
+
+--- Component: ---
+react-dom 16.14.0 - Npm
+--- Found at: ---
+/s/node_modules/react-dom/package.json
+
+--- Component: ---
+strip-bom 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/strip-bom/package.json
+
+--- Component: ---
+extend-shallow 3.0.2 - Npm
+--- Found at: ---
+/s/node_modules/extend-shallow/package.json
+
+--- Component: ---
+css-loader 7.1.2 - Npm
+--- Found at: ---
+/s/node_modules/css-loader/package.json
+
+--- Component: ---
+is-weakset 2.0.4 - Npm
+--- Found at: ---
+/s/node_modules/is-weakset/package.json
+
+--- Component: ---
+tapable 2.3.0 - Npm
+--- Found at: ---
+/s/node_modules/tapable/package.json
+
+--- Component: ---
+anymatch 3.1.3 - Npm
+--- Found at: ---
+/s/node_modules/anymatch/package.json
+
+--- Component: ---
+is-nan 1.3.2 - Npm
+--- Found at: ---
+/s/node_modules/is-nan/package.json
+
+--- Component: ---
+call-bind 1.0.8 - Npm
+--- Found at: ---
+/s/node_modules/call-bind/package.json
+
+--- Component: ---
+require-directory 2.1.1 - Npm
+--- Found at: ---
+/s/node_modules/require-directory/package.json
+
+--- Component: ---
+@pkgjs/parseargs 0.11.0 - Npm
+--- Found at: ---
+/s/node_modules/@pkgjs/parseargs/package.json
+
+--- Component: ---
+temporal-spec 0.3.0 - Npm
+--- Found at: ---
+/s/node_modules/temporal-spec/package.json
+
+--- Component: ---
+content-type 1.0.5 - Npm
+--- Found at: ---
+/s/node_modules/content-type/package.json
+
+--- Component: ---
+node-fetch 2.6.7 - Npm
+--- Found at: ---
+/s/node_modules/node-fetch/package.json
+
+--- Component: ---
+get-stream 5.2.0 - Npm
+--- Found at: ---
+/s/node_modules/get-stream/package.json
+
+--- Component: ---
+now-and-later 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/now-and-later/package.json
+
+--- Component: ---
+brorand 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/brorand/package.json
+
+--- Component: ---
+apollo-boost 0.4.9 - Npm
+--- Found at: ---
+/s/node_modules/apollo-boost/package.json
+
+--- Component: ---
+pretty-format 24.9.0 - Npm
+--- Found at: ---
+/s/node_modules/pretty-format/package.json
+
+--- Component: ---
+log-symbols 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/ora/node_modules/log-symbols/package.json
+
+--- Component: ---
+commander 2.20.3 - Npm
+--- Found at: ---
+/s/node_modules/commander/package.json
+
+--- Component: ---
+reflect.getprototypeof 1.0.10 - Npm
+--- Found at: ---
+/s/node_modules/reflect.getprototypeof/package.json
+
+--- Component: ---
+playwright 1.56.1 - Npm
+--- Found at: ---
+/s/node_modules/playwright/package.json
+
+--- Component: ---
+zen-observable-ts 0.8.21 - Npm
+--- Found at: ---
+/s/node_modules/zen-observable-ts/package.json
+
+--- Component: ---
+readable-stream 2.3.8 - Npm
+--- Found at: ---
+/s/node_modules/readable-stream/package.json
+
+--- Component: ---
+npm-run-path 4.0.1 - Npm
+--- Found at: ---
+/s/node_modules/npm-run-path/package.json
+
+--- Component: ---
+lru-cache 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/lru-cache/package.json
+
+--- Component: ---
+@typescript-eslint/project-service 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/project-service/package.json
+
+--- Component: ---
+@typescript-eslint/visitor-keys 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/visitor-keys/package.json
+
+--- Component: ---
+apollo-cache 1.3.5 - Npm
+--- Found at: ---
+/s/node_modules/apollo-cache/package.json
+
+--- Component: ---
+data-urls 7.0.0 - Npm
+--- Found at: ---
+/s/node_modules/data-urls/package.json
+
+--- Component: ---
+sigmund 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/sigmund/package.json
+
+--- Component: ---
+@types/webpack-env 1.16.2 - Npm
+--- Found at: ---
+/s/node_modules/@types/webpack-env/package.json
+
+--- Component: ---
+webpack-cli 4.2.0 - Npm
+--- Found at: ---
+/s/node_modules/webpack-cli/package.json
+
+--- Component: ---
+path-to-regexp 1.9.0 - Npm
+--- Found at: ---
+/s/node_modules/path-to-regexp/package.json
+
+--- Component: ---
+semver 5.7.2 - Npm
+--- Found at: ---
+/s/node_modules/editorconfig/node_modules/semver/package.json
+
+--- Component: ---
+yargs-parser 21.1.1 - Npm
+--- Found at: ---
+/s/node_modules/yargs-parser/package.json
+
+--- Component: ---
+is-finalizationregistry 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/is-finalizationregistry/package.json
+
+--- Component: ---
+is-binary-path 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/is-binary-path/package.json
+
+--- Component: ---
+@octokit/request 10.0.3 - Npm
+--- Found at: ---
+/s/node_modules/@octokit/request/package.json
+
+--- Component: ---
+postcss-selector-parser 7.1.0 - Npm
+--- Found at: ---
+/s/node_modules/postcss-selector-parser/package.json
+
+--- Component: ---
+lru-cache 10.4.3 - Npm
+--- Found at: ---
+/s/node_modules/path-scurry/node_modules/lru-cache/package.json
+
+--- Component: ---
+has-flag 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/has-flag/package.json
+
+--- Component: ---
+natural-compare 1.4.0 - Npm
+--- Found at: ---
+/s/node_modules/natural-compare/package.json
+
+--- Component: ---
+duplexer 0.1.2 - Npm
+--- Found at: ---
+/s/node_modules/duplexer/package.json
+
+--- Component: ---
+tinyglobby 0.2.15 - Npm
+--- Found at: ---
+/s/node_modules/eslint-import-resolver-typescript/node_modules/tinyglobby/package.json
+
+--- Component: ---
+cloneable-readable 1.1.3 - Npm
+--- Found at: ---
+/s/node_modules/cloneable-readable/package.json
+
+--- Component: ---
+cli-spinners 2.9.2 - Npm
+--- Found at: ---
+/s/node_modules/cli-spinners/package.json
+
+--- Component: ---
+fdir 6.5.0 - Npm
+--- Found at: ---
+/s/node_modules/eslint-import-resolver-typescript/node_modules/fdir/package.json
+
+--- Component: ---
+string.prototype.trim 1.2.10 - Npm
+--- Found at: ---
+/s/node_modules/string.prototype.trim/package.json
+
+--- Component: ---
+shebang-command 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/shebang-command/package.json
+
+--- Component: ---
+p-try 2.2.0 - Npm
+--- Found at: ---
+/s/node_modules/p-try/package.json
+
+--- Component: ---
+debug 4.4.1 - Npm
+--- Found at: ---
+/s/node_modules/debug/package.json
+
+--- Component: ---
+acorn 8.15.0 - Npm
+--- Found at: ---
+/s/node_modules/acorn/package.json
+
+--- Component: ---
+object.assign 4.1.2 - Npm
+--- Found at: ---
+/s/node_modules/object.assign/package.json
+
+--- Component: ---
+statuses 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/koa/node_modules/statuses/package.json
+
+--- Component: ---
+koa-mount 4.2.0 - Npm
+--- Found at: ---
+/s/node_modules/koa-mount/package.json
+
+--- Component: ---
+istanbul-lib-coverage 3.2.2 - Npm
+--- Found at: ---
+/s/node_modules/istanbul-lib-coverage/package.json
+
+--- Component: ---
+which-boxed-primitive 1.1.1 - Npm
+--- Found at: ---
+/s/node_modules/which-boxed-primitive/package.json
+
+--- Component: ---
+es-module-lexer 2.0.0 - Npm
+--- Found at: ---
+/s/node_modules/es-module-lexer/package.json
+
+--- Component: ---
+get-east-asian-width 1.3.0 - Npm
+--- Found at: ---
+/s/node_modules/get-east-asian-width/package.json
+
+--- Component: ---
+is-unc-path 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/is-unc-path/package.json
+
+--- Component: ---
+@playwright/browser-chromium 1.54.1 - Npm
+--- Found at: ---
+/s/node_modules/@playwright/browser-chromium/package.json
+
+--- Component: ---
+globals 14.0.0 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/eslintrc/node_modules/globals/package.json
+
+--- Component: ---
+morgan 1.11.0 - Npm
+--- Found at: ---
+/s/node_modules/morgan/package.json
+
+--- Component: ---
+ccount 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/ccount/package.json
+
+--- Component: ---
+word-wrap 1.2.5 - Npm
+--- Found at: ---
+/s/node_modules/word-wrap/package.json
+
+--- Component: ---
+split 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/split/package.json
+
+--- Component: ---
+ripemd160 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/ripemd160/package.json
+
+--- Component: ---
+imurmurhash 0.1.4 - Npm
+--- Found at: ---
+/s/node_modules/imurmurhash/package.json
+
+--- Component: ---
+@types/minimatch 3.0.5 - Npm
+--- Found at: ---
+/s/node_modules/multimatch/node_modules/@types/minimatch/package.json
+
+--- Component: ---
+unist-util-visit 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/unist-util-visit/package.json
+
+--- Component: ---
+function.prototype.name 1.1.8 - Npm
+--- Found at: ---
+/s/node_modules/function.prototype.name/package.json
+
+--- Component: ---
+events 3.3.0 - Npm
+--- Found at: ---
+/s/node_modules/webpack/node_modules/events/package.json
+
+--- Component: ---
+deepmerge 4.2.2 - Npm
+--- Found at: ---
+/s/node_modules/deepmerge/package.json
+
+--- Component: ---
+@cspotcode/source-map-support 0.8.1 - Npm
+--- Found at: ---
+/s/node_modules/@cspotcode/source-map-support/package.json
+
+--- Component: ---
+uuid 14.0.0 - Npm
+--- Found at: ---
+/s/node_modules/uuid/package.json
+
+--- Component: ---
+@sinonjs/fake-timers 6.0.1 - Npm
+--- Found at: ---
+/s/node_modules/@sinonjs/fake-timers/package.json
+
+--- Component: ---
+camelcase 6.3.0 - Npm
+--- Found at: ---
+/s/node_modules/camelcase/package.json
+
+--- Component: ---
+@tsconfig/node16 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/@tsconfig/node16/package.json
+
+--- Component: ---
+gunzip-maybe 1.4.2 - Npm
+--- Found at: ---
+/s/node_modules/gunzip-maybe/package.json
+
+--- Component: ---
+@jest/types 24.9.0 - Npm
+--- Found at: ---
+/s/node_modules/@jest/types/package.json
+
+--- Component: ---
+sinon 9.0.0 - Npm
+--- Found at: ---
+/s/node_modules/sinon/package.json
+
+--- Component: ---
+error-ex 1.3.2 - Npm
+--- Found at: ---
+/s/node_modules/error-ex/package.json
+
+--- Component: ---
+@types/mocha 10.0.10 - Npm
+--- Found at: ---
+/s/node_modules/@types/mocha/package.json
+
+--- Component: ---
+v8-compile-cache-lib 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/v8-compile-cache-lib/package.json
+
+--- Component: ---
+react-testing-library 7.0.1 - Npm
+--- Found at: ---
+/s/node_modules/react-testing-library/package.json
+
+--- Component: ---
+fdir 6.4.6 - Npm
+--- Found at: ---
+/s/node_modules/tinyglobby/node_modules/fdir/package.json
+
+--- Component: ---
+svg-inline-loader 0.8.2 - Npm
+--- Found at: ---
+/s/node_modules/svg-inline-loader/package.json
+
+--- Component: ---
+@xtuc/ieee754 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/@xtuc/ieee754/package.json
+
+--- Component: ---
+tsconfig-paths 3.15.0 - Npm
+--- Found at: ---
+/s/node_modules/tsconfig-paths/package.json
+
+--- Component: ---
+dom-testing-library 4.1.1 - Npm
+--- Found at: ---
+/s/node_modules/dom-testing-library/package.json
+
+--- Component: ---
+mocha-junit-reporter 1.23.0 - Npm
+--- Found at: ---
+/s/node_modules/mocha-junit-reporter/package.json
+
+--- Component: ---
+@humanwhocodes/retry 0.4.3 - Npm
+--- Found at: ---
+/s/node_modules/@humanwhocodes/retry/package.json
+
+--- Component: ---
+hasown 2.0.2 - Npm
+--- Found at: ---
+/s/node_modules/hasown/package.json
+
+--- Component: ---
+supports-preserve-symlinks-flag 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/supports-preserve-symlinks-flag/package.json
+
+--- Component: ---
+regexp.prototype.flags 1.5.4 - Npm
+--- Found at: ---
+/s/node_modules/regexp.prototype.flags/package.json
+
+--- Component: ---
+path-is-absolute 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/path-is-absolute/package.json
+
+--- Component: ---
+style-loader 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/style-loader/package.json
+
+--- Component: ---
+webpack-merge 4.2.2 - Npm
+--- Found at: ---
+/s/node_modules/webpack-merge/package.json
+
+--- Component: ---
+electron-to-chromium 1.5.286 - Npm
+--- Found at: ---
+/s/node_modules/electron-to-chromium/package.json
+
+--- Component: ---
+commandpost 1.4.0 - Npm
+--- Found at: ---
+/s/node_modules/commandpost/package.json
+
+--- Component: ---
+fs.realpath 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/fs.realpath/package.json
+
+--- Component: ---
+diff 7.0.0 - Npm
+--- Found at: ---
+/s/node_modules/diff/package.json
+
+--- Component: ---
+whatwg-url 16.0.1 - Npm
+--- Found at: ---
+/s/node_modules/whatwg-url/package.json
+
+--- Component: ---
+husky 8.0.1 - Npm
+--- Found at: ---
+/s/node_modules/husky/package.json
+
+--- Component: ---
+typed-array-byte-offset 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/typed-array-byte-offset/package.json
+
+--- Component: ---
+immediate 3.0.6 - Npm
+--- Found at: ---
+/s/node_modules/immediate/package.json
+
+--- Component: ---
+typescript 5.9.2 - Npm
+--- Found at: ---
+/s/node_modules/typescript/package.json
+
+--- Component: ---
+use-typescript-formatter-api-sample 0.0.1 - Npm
+--- Found at: ---
+/s/node_modules/typescript-formatter/example/package.json
+
+--- Component: ---
+@istanbuljs/schema 0.1.3 - Npm
+--- Found at: ---
+/s/node_modules/@istanbuljs/schema/package.json
+
+--- Component: ---
+foreground-child 3.3.1 - Npm
+--- Found at: ---
+/s/node_modules/foreground-child/package.json
+
+--- Component: ---
+clone-stats 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/clone-stats/package.json
+
+--- Component: ---
+@types/eslint 9.6.1 - Npm
+--- Found at: ---
+/s/node_modules/@types/eslint/package.json
+
+--- Component: ---
+lie 3.3.0 - Npm
+--- Found at: ---
+/s/node_modules/lie/package.json
+
+--- Component: ---
+loader-runner 4.3.1 - Npm
+--- Found at: ---
+/s/node_modules/loader-runner/package.json
+
+--- Component: ---
+clone 2.1.2 - Npm
+--- Found at: ---
+/s/node_modules/clone/package.json
+
+--- Component: ---
+randomfill 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/randomfill/package.json
+
+--- Component: ---
+json-parse-even-better-errors 2.3.1 - Npm
+--- Found at: ---
+/s/node_modules/json-parse-even-better-errors/package.json
+
+--- Component: ---
+isarray 0.0.1 - Npm
+--- Found at: ---
+/s/node_modules/path-to-regexp/node_modules/isarray/package.json
+
+--- Component: ---
+@jridgewell/gen-mapping 0.3.13 - Npm
+--- Found at: ---
+/s/node_modules/@jridgewell/gen-mapping/package.json
+
+--- Component: ---
+micromark-util-encode 2.0.1 - Npm
+--- Found at: ---
+/s/node_modules/micromark-util-encode/package.json
+
+--- Component: ---
+@types/marked 0.7.4 - Npm
+--- Found at: ---
+/s/node_modules/@types/marked/package.json
+
+--- Component: ---
+@types/react-dom 16.9.11 - Npm
+--- Found at: ---
+/s/node_modules/@types/react-dom/package.json
+
+--- Component: ---
+p-all 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/p-all/package.json
+
+--- Component: ---
+lodash 4.18.1 - Npm
+--- Found at: ---
+/s/node_modules/lodash/package.json
+
+--- Component: ---
+@jridgewell/source-map 0.3.11 - Npm
+--- Found at: ---
+/s/node_modules/@jridgewell/source-map/package.json
+
+--- Component: ---
+@types/mdast 4.0.4 - Npm
+--- Found at: ---
+/s/node_modules/@types/mdast/package.json
+
+--- Component: ---
+vscode-test-web-fs 0.0.1 - Npm
+--- Found at: ---
+/s/node_modules/@vscode/test-web/fs-provider/package.json
+
+--- Component: ---
+@babel/code-frame 7.27.1 - Npm
+--- Found at: ---
+/s/node_modules/@babel/code-frame/package.json
+
+--- Component: ---
+@eslint/core 0.15.2 - Npm
+--- Found at: ---
+/s/node_modules/@eslint/core/package.json
+
+--- Component: ---
+js-yaml 4.3.1 - Npm
+--- Found at: ---
+/s/node_modules/js-yaml/package.json
+
+--- Component: ---
+diffie-hellman 5.0.3 - Npm
+--- Found at: ---
+/s/node_modules/diffie-hellman/package.json
+
+--- Component: ---
+@types/json5 0.0.29 - Npm
+--- Found at: ---
+/s/node_modules/@types/json5/package.json
+
+--- Component: ---
+vary 1.1.2 - Npm
+--- Found at: ---
+/s/node_modules/vary/package.json
+
+--- Component: ---
+@nodelib/fs.walk 1.2.6 - Npm
+--- Found at: ---
+/s/node_modules/@nodelib/fs.walk/package.json
+
+--- Component: ---
+cross-fetch-polyfill 0.0.0 - Npm
+--- Found at: ---
+/s/node_modules/cross-fetch/polyfill/package.json
+
+--- Component: ---
+@my-scope/package-a 0.0.0 - Npm
+--- Found at: ---
+/s/node_modules/resolve/test/resolver/multirepo/packages/package-a/package.json
+
+--- Component: ---
+@sinonjs/samsam 5.3.1 - Npm
+--- Found at: ---
+/s/node_modules/@sinonjs/samsam/package.json
+
+--- Component: ---
+@types/zen-observable 0.8.2 - Npm
+--- Found at: ---
+/s/node_modules/@types/zen-observable/package.json
+
+--- Component: ---
+source-map-support 0.5.19 - Npm
+--- Found at: ---
+/s/node_modules/source-map-support/package.json
+
+--- Component: ---
+keyv 4.5.4 - Npm
+--- Found at: ---
+/s/node_modules/keyv/package.json
+
+--- Component: ---
+unbox-primitive 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/unbox-primitive/package.json
+
+--- Component: ---
+koa-send 5.0.1 - Npm
+--- Found at: ---
+/s/node_modules/koa-send/package.json
+
+--- Component: ---
+@types/estree 1.0.8 - Npm
+--- Found at: ---
+/s/node_modules/@types/estree/package.json
+
+--- Component: ---
+@typescript-eslint/typescript-estree 8.44.1 - Npm
+--- Found at: ---
+/s/node_modules/@typescript-eslint/typescript-estree/package.json
+
+--- Component: ---
+cssesc 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/cssesc/package.json
+
+--- Component: ---
+micromatch 4.0.8 - Npm
+--- Found at: ---
+/s/node_modules/micromatch/package.json
+
+--- Component: ---
+color-name 1.1.4 - Npm
+--- Found at: ---
+/s/node_modules/color-name/package.json
+
+--- Component: ---
+wrap-ansi 8.1.0 - Npm
+--- Found at: ---
+/s/node_modules/@isaacs/cliui/node_modules/wrap-ansi/package.json
+
+--- Component: ---
+tr46 0.0.3 - Npm
+--- Found at: ---
+/s/node_modules/node-fetch/node_modules/tr46/package.json
+
+--- Component: ---
+esutils 2.0.3 - Npm
+--- Found at: ---
+/s/node_modules/esutils/package.json
+
+--- Component: ---
+@nevware21/ts-utils 0.15.0 - Npm
+--- Found at: ---
+/s/node_modules/@nevware21/ts-utils/package.json
+
+--- Component: ---
+@webassemblyjs/helper-api-error 1.13.2 - Npm
+--- Found at: ---
+/s/node_modules/@webassemblyjs/helper-api-error/package.json
+
+--- Component: ---
+pump 3.0.0 - Npm
+--- Found at: ---
+/s/node_modules/pump/package.json
+
+--- Component: ---
+eslint-scope 5.1.1 - Npm
+--- Found at: ---
+/s/node_modules/eslint-scope/package.json
+
+--- Component: ---
+destroy 1.2.0 - Npm
+--- Found at: ---
+/s/node_modules/destroy/package.json
+
+--- Component: ---
+temp 0.9.4 - Npm
+--- Found at: ---
+/s/node_modules/temp/package.json
+
+--- Component: ---
+balanced-match 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/balanced-match/package.json
+
+--- Component: ---
+http-assert 1.5.0 - Npm
+--- Found at: ---
+/s/node_modules/http-assert/package.json
+
+--- Component: ---
+eslint-import-context 0.1.9 - Npm
+--- Found at: ---
+/s/node_modules/eslint-import-context/package.json
+
+--- Component: ---
+dayjs 1.10.4 - Npm
+--- Found at: ---
+/s/node_modules/dayjs/package.json
+
+--- Component: ---
+toidentifier 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/toidentifier/package.json
+
+--- Component: ---
+@tsconfig/node12 1.0.11 - Npm
+--- Found at: ---
+/s/node_modules/@tsconfig/node12/package.json
+
+--- Component: ---
+to-regex-range 5.0.1 - Npm
+--- Found at: ---
+/s/node_modules/to-regex-range/package.json
+
+--- Component: ---
+resolve 1.22.10 - Npm
+--- Found at: ---
+/s/node_modules/resolve/package.json
+
+--- Component: ---
+browserslist 4.28.1 - Npm
+--- Found at: ---
+/s/node_modules/browserslist/package.json
+
+--- Component: ---
+glob-parent 3.1.0 - Npm
+--- Found at: ---
+/s/node_modules/glob-stream/node_modules/glob-parent/package.json
+
+--- Component: ---
+@asamuzakjp/dom-selector 6.8.1 - Npm
+--- Found at: ---
+/s/node_modules/@asamuzakjp/dom-selector/package.json
+
+--- Component: ---
+doctrine 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/doctrine/package.json
+
+--- Component: ---
+@microsoft/1ds-core-js 4.4.1 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/1ds-core-js/package.json
+
+--- Component: ---
+character-entities-html4 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/character-entities-html4/package.json
+
+--- Component: ---
+safe-buffer 5.2.1 - Npm
+--- Found at: ---
+/s/node_modules/safe-buffer/package.json
+
+--- Component: ---
+html-encoding-sniffer 6.0.0 - Npm
+--- Found at: ---
+/s/node_modules/html-encoding-sniffer/package.json
+
+--- Component: ---
+safe-regex-test 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/safe-regex-test/package.json
+
+--- Component: ---
+parseurl 1.3.3 - Npm
+--- Found at: ---
+/s/node_modules/parseurl/package.json
+
+--- Component: ---
+@bramus/specificity 2.4.2 - Npm
+--- Found at: ---
+/s/node_modules/@bramus/specificity/package.json
+
+--- Component: ---
+@microsoft/applicationinsights-shims 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/applicationinsights-shims/package.json
+
+--- Component: ---
+apollo-link 1.2.14 - Npm
+--- Found at: ---
+/s/node_modules/apollo-link/package.json
+
+--- Component: ---
+inflight 1.0.6 - Npm
+--- Found at: ---
+/s/node_modules/inflight/package.json
+
+--- Component: ---
+es-define-property 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/es-define-property/package.json
+
+--- Component: ---
+create-hmac 1.1.7 - Npm
+--- Found at: ---
+/s/node_modules/create-hmac/package.json
+
+--- Component: ---
+@types/istanbul-lib-coverage 2.0.6 - Npm
+--- Found at: ---
+/s/node_modules/v8-to-istanbul/node_modules/@types/istanbul-lib-coverage/package.json
+
+--- Component: ---
+semver 6.3.1 - Npm
+--- Found at: ---
+/s/node_modules/eslint-plugin-import/node_modules/semver/package.json
+
+--- Component: ---
+define-properties 1.2.1 - Npm
+--- Found at: ---
+/s/node_modules/define-properties/package.json
+
+--- Component: ---
+webpack-sources 3.5.0 - Npm
+--- Found at: ---
+/s/node_modules/webpack-sources/package.json
+
+--- Component: ---
+istanbul-lib-report 3.0.1 - Npm
+--- Found at: ---
+/s/node_modules/istanbul-lib-report/package.json
+
+--- Component: ---
+array-union 2.1.0 - Npm
+--- Found at: ---
+/s/node_modules/array-union/package.json
+
+--- Component: ---
+buffer-equal 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/buffer-equal/package.json
+
+--- Component: ---
+path-exists 4.0.0 - Npm
+--- Found at: ---
+/s/node_modules/path-exists/package.json
+
+--- Component: ---
+arraybuffer.prototype.slice 1.0.4 - Npm
+--- Found at: ---
+/s/node_modules/arraybuffer.prototype.slice/package.json
+
+--- Component: ---
+crypto-browserify 3.12.0 - Npm
+--- Found at: ---
+/s/node_modules/crypto-browserify/package.json
+
+--- Component: ---
+@exodus/bytes 1.15.0 - Npm
+--- Found at: ---
+/s/node_modules/@exodus/bytes/package.json
+
+--- Component: ---
+own-keys 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/own-keys/package.json
+
+--- Component: ---
+is-bigint 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/is-bigint/package.json
+
+--- Component: ---
+merge-options 3.0.4 - Npm
+--- Found at: ---
+/s/node_modules/merge-options/package.json
+
+--- Component: ---
+koa-morgan 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/koa-morgan/package.json
+
+--- Component: ---
+@microsoft/dynamicproto-js 2.0.5 - Npm
+--- Found at: ---
+/s/node_modules/@microsoft/dynamicproto-js/package.json
+
+--- Component: ---
+arg 4.1.3 - Npm
+--- Found at: ---
+/s/node_modules/arg/package.json
+
+--- Component: ---
+tty 1.0.1 - Npm
+--- Found at: ---
+/s/node_modules/tty/package.json
+
+--- Component: ---
+string-width 5.1.2 - Npm
+--- Found at: ---
+/s/node_modules/@isaacs/cliui/node_modules/string-width/package.json
+
+--- Component: ---
+stream-http 3.2.0 - Npm
+--- Found at: ---
+/s/node_modules/stream-http/package.json
+
+--- Component: ---
+webpack 5.104.1 - Npm
+--- Found at: ---
+/s/node_modules/webpack/package.json
+
+--- Component: ---
+stop-iteration-iterator 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/stop-iteration-iterator/package.json
+
+--- Component: ---
+tldts-core 7.0.25 - Npm
+--- Found at: ---
+/s/node_modules/tldts-core/package.json
+
+--- Component: ---
+array-buffer-byte-length 1.0.2 - Npm
+--- Found at: ---
+/s/node_modules/array-buffer-byte-length/package.json
+
+--- Component: ---
+os-browserify 0.3.0 - Npm
+--- Found at: ---
+/s/node_modules/os-browserify/package.json
+
+--- Component: ---
+@jridgewell/trace-mapping 0.3.25 - Npm
+--- Found at: ---
+/s/node_modules/@jridgewell/trace-mapping/package.json
+
+--- Component: ---
+browserify-rsa 4.1.1 - Npm
+--- Found at: ---
+/s/node_modules/browserify-rsa/package.json
+
+--- Component: ---
+zwitch 2.0.4 - Npm
+--- Found at: ---
+/s/node_modules/zwitch/package.json
+
+--- Component: ---
+has-bigints 1.1.0 - Npm
+--- Found at: ---
+/s/node_modules/has-bigints/package.json
+
+--- Component: ---
+delegates 1.0.0 - Npm
+--- Found at: ---
+/s/node_modules/delegates/package.json
+
+--- Component: ---
+ora 8.2.0 - Npm
+--- Found at: ---
+/s/node_modules/ora/package.json
+
+--- Component: ---
+unist-util-position 5.0.0 - Npm
+--- Found at: ---
+/s/node_modules/unist-util-position/package.json
+
+--- Component: ---
+fastq 1.11.0 - Npm
+--- Found at: ---
+/s/node_modules/fastq/package.json
+
+
+
+2026-08-12 11:24:24.334 +00:00 [INF] Submitting 975 registrations.
+2026-08-12 11:24:39.483 +00:00 [INF] Submitted 975 registrations.
+2026-08-12 11:24:39.483 +00:00 [INF] Took 13.989271800000001 seconds to submit the registrations.
+2026-08-12 11:24:41.437 +00:00 [INF] 
+2026-08-12 11:24:41.437 +00:00 [INF] __________________________________________________________________________________________________________________
+2026-08-12 11:24:41.437 +00:00 [INF] |Legal Alerts                                                                                                    |
+2026-08-12 11:24:41.437 +00:00 [INF] |________________________________________________________________________________________________________________|
+2026-08-12 11:24:41.437 +00:00 [INF] |Alert title                             |Affected component                      |Severity                      |
+2026-08-12 11:24:41.437 +00:00 [INF] |________________________________________|________________________________________|______________________________|
+2026-08-12 11:24:41.437 +00:00 [INF] |CC-BY-SA-4.0 requires legal review      |glob 7.1.6                              |High                          |
+2026-08-12 11:24:41.437 +00:00 [INF] |________________________________________|________________________________________|______________________________|
+2026-08-12 11:24:41.437 +00:00 [INF] 
+2026-08-12 11:24:41.438 +00:00 [WRN] Component Governance detected 1 legal alerts. Microsoft's Open Source policy requires that all legal issues found by this task be addressed by answering questions in the legal alert and completing necessary legal reviews through the Component Governance user experience. Visit https://aka.ms/cglegalalerts for more information.
+2026-08-12 11:24:41.440 +00:00 [INF] 
+2026-08-12 11:24:41.440 +00:00 [INF] _________________________________________________________________________________________________________________________________________________
+2026-08-12 11:24:41.440 +00:00 [INF] |Security Alerts                                                                                                                                |
+2026-08-12 11:24:41.440 +00:00 [INF] |_______________________________________________________________________________________________________________________________________________|
+2026-08-12 11:24:41.440 +00:00 [INF] |Alert title                             |Affected component                      |Severity                      |Due date                      |
+2026-08-12 11:24:41.440 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.440 +00:00 [INF] |CVE-2026-13149                          |brace-expansion 1.1.13                  |High                          |                              |
+2026-08-12 11:24:41.440 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.440 +00:00 [INF] |CVE-2026-13149                          |brace-expansion 2.0.3                   |High                          |                              |
+2026-08-12 11:24:41.440 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.440 +00:00 [INF] |CVE-2026-14257                          |brace-expansion 2.0.3                   |High                          |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |CVE-2026-14257                          |brace-expansion 1.1.13                  |High                          |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |CVE-2026-67213                          |nanoid 3.3.16                           |High                          |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |CVE-2026-69152                          |brace-expansion 1.1.13                  |High                          |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |CVE-2026-69152                          |brace-expansion 2.0.3                   |High                          |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |MVS-2019-rfgw-4x6j                      |md5.js 1.3.5                            |Medium                        |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |MVS-2020-79q4-922c                      |hash.js 1.1.7                           |Medium                        |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |MVS-2026-h644-p4w8                      |keyv 4.5.4                              |Medium                        |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |CVE-2025-14505                          |elliptic 6.6.1                          |Low                           |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |CVE-2026-24001                          |diff 7.0.0                              |Low                           |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |MVS-2021-w6qm-jxf5                      |string_decoder 1.1.1                    |Low                           |                              |
+2026-08-12 11:24:41.441 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.441 +00:00 [INF] |MVS-2021-w6qm-jxf5                      |string_decoder 1.3.0                    |Low                           |                              |
+2026-08-12 11:24:41.442 +00:00 [INF] |________________________________________|________________________________________|______________________________|______________________________|
+2026-08-12 11:24:41.442 +00:00 [INF] 
+2026-08-12 11:24:41.443 +00:00 [WRN] Component Governance detected 7 security related alerts at or above "High" severity. The configuration of this build enforces warnings for all security alerts at or above "High" severity. Please address these security alerts and visit https://aka.ms/cgbuildtaskdocs/#yaml-editor for more details about AlertWarningLevel configuration.
+2026-08-12 11:24:41.443 +00:00 [INF] To change the severity threshold or build result, either dismiss the alerts in Component Governance or update the settings of this build task.
+2026-08-12 11:24:41.443 +00:00 [INF] Please see our support page at https://aka.ms/cg-support to get help with questions related to Component Governance.
+2026-08-12 11:24:41.449 +00:00 [WRN] Component Governance detected 14 security alert(s). Prioritize resolving these alerts as they pose a security risk to the whole company. Please visit https://aka.ms/resolvesecurityalerts for more details about resolving security alerts
+2026-08-12 11:24:41.453 +00:00 [INF] Took 0.542762 seconds to query alerts.
+2026-08-12 11:24:41.458 +00:00 [INF] Component Governance Alerts:            https://dev.azure.com/vscode/3d7560e5-9461-4976-8a08-7dfb41603342/_componentGovernance/190517?_a=alerts&typeId=10292000
+2026-08-12 11:24:41.458 +00:00 [INF] Component Governance Detection History: https://dev.azure.com/vscode/3d7560e5-9461-4976-8a08-7dfb41603342/_componentGovernance/190517?_a=history&typeId=10292000
+2026-08-12 11:24:41.491 +00:00 [INF] Experiment UvLockDetectorExperiment finished with 0 components in the control group and 0 components in the experiment group
+2026-08-12 11:24:41.491 +00:00 [INF] Experiment UvLockDetectorExperiment has no components in either group, skipping processing
+2026-08-12 11:24:41.492 +00:00 [INF] Experiment MSBuildBinaryLogDetector finished with 0 components in the control group and 0 components in the experiment group
+2026-08-12 11:24:41.492 +00:00 [INF] Experiment MSBuildBinaryLogDetector has no components in either group, skipping processing
+2026-08-12 11:24:41.492 +00:00 [INF] Experiment CondaLockDetectorExperiment finished with 0 components in the control group and 0 components in the experiment group
+2026-08-12 11:24:41.492 +00:00 [INF] Experiment CondaLockDetectorExperiment has no components in either group, skipping processing
+2026-08-12 11:24:42.139 +00:00 [INF] Because the task was auto injected exit code "Success" was returned in place of exit code "AlertsAboveThreshold"
+2026-08-12 11:24:42.139 +00:00 [INF] For more information about configuring the build task please visit: https://aka.ms/cgbuildtaskdocs
